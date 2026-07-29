@@ -1,2286 +1,3122 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dr. Kishan's Clinic – Family Physician & Day Care, BTM Layout, Bengaluru</title>
-<meta name="description" content="Dr. Kishan J Kunte – Trusted Family Physician & Day Care Clinic in BTM Layout, Bengaluru. MBBS, MD, DFM. 9+ years experience. IV Fluids, Diabetes Care, General Medicine." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<style>
-  :root {
-    --blue-deep: #0d4f8b;
-    --blue-mid: #1a6bb5;
-    --blue-light: #2d8fd4;
-    --teal: #29a8a8;
-    --teal-light: #3dc4c4;
-    --green-soft: #e8f5f5;
-    --white: #ffffff;
-    --off-white: #f7fbff;
-    --gray-50: #f4f7fa;
-    --gray-100: #e8eef5;
-    --gray-300: #b0bec5;
-    --gray-500: #607d8b;
-    --gray-700: #37474f;
-    --gray-900: #1a2530;
-    --text-body: #2e3d49;
-    --shadow-sm: 0 2px 8px rgba(13,79,139,0.08);
-    --shadow-md: 0 4px 20px rgba(13,79,139,0.12);
-    --shadow-lg: 0 8px 40px rgba(13,79,139,0.16);
-    --radius: 12px;
-    --radius-lg: 20px;
-  }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Kishan's Clinic – Family Physician & Day Care, BTM Layout, Bengaluru</title>
+  <meta name="description"
+    content="Dr. Kishan J Kunte – Trusted Family Physician & Day Care Clinic in BTM Layout, Bengaluru. MBBS, MD, DFM. 9+ years experience. IV Fluids, Diabetes Care, General Medicine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --blue-deep: #0d4f8b;
+      --blue-mid: #1a6bb5;
+      --blue-light: #2d8fd4;
+      --teal: #29a8a8;
+      --teal-light: #3dc4c4;
+      --green-soft: #e8f5f5;
+      --white: #ffffff;
+      --off-white: #f7fbff;
+      --gray-50: #f4f7fa;
+      --gray-100: #e8eef5;
+      --gray-300: #b0bec5;
+      --gray-500: #607d8b;
+      --gray-700: #37474f;
+      --gray-900: #1a2530;
+      --text-body: #2e3d49;
+      --shadow-sm: 0 2px 8px rgba(13, 79, 139, 0.08);
+      --shadow-md: 0 4px 20px rgba(13, 79, 139, 0.12);
+      --shadow-lg: 0 8px 40px rgba(13, 79, 139, 0.16);
+      --radius: 12px;
+      --radius-lg: 20px;
+    }
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    color: var(--text-body);
-    background: var(--white);
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text-body);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
 
-  /* ── HEADER / NAV ── */
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: var(--white);
-    border-bottom: 1px solid var(--gray-100);
-    box-shadow: var(--shadow-sm);
-  }
-  nav {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-    height: 68px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-  }
-  .nav-logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-  }
-  .nav-logo-icon {
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-  }
-  .nav-brand {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.1;
-  }
-  .nav-brand-name {
-    font-family: 'Lora', serif;
-    font-weight: 700;
-    font-size: 1.05rem;
-    color: var(--blue-deep);
-    letter-spacing: -0.01em;
-  }
-  .nav-brand-sub {
-    font-size: 0.68rem;
-    color: var(--gray-500);
-    font-weight: 400;
-    letter-spacing: 0.03em;
-  }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    list-style: none;
-  }
-  .nav-links a {
-    text-decoration: none;
-    font-size: 0.88rem;
-    font-weight: 500;
-    color: var(--gray-700);
-    transition: color 0.2s;
-    letter-spacing: 0.01em;
-  }
-  .nav-links a:hover { color: var(--blue-mid); }
-  .nav-cta {
-    background: var(--blue-mid);
-    color: var(--white) !important;
-    padding: 9px 20px;
-    border-radius: 8px;
-    font-weight: 600 !important;
-    transition: background 0.2s !important;
-  }
-  .nav-cta:hover { background: var(--blue-deep) !important; color: var(--white) !important; }
-  .nav-phone-mini {
-    font-size: 0.82rem;
-    color: var(--teal);
-    font-weight: 600;
-  }
+    /* ── HEADER / NAV ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-sm);
+    }
 
-  /* ── HERO ── */
-  .hero {
-    background: linear-gradient(135deg, #f0f7ff 0%, #e8f4ff 50%, #f0fbfb 100%);
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: '';
-    position: absolute;
-    top: -80px;
-    right: -80px;
-    width: 500px;
-    height: 500px;
-    background: radial-gradient(circle, rgba(41,168,168,0.08) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .hero-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 64px 24px 56px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
-    align-items: center;
-  }
-  .hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: rgba(41,168,168,0.1);
-    border: 1px solid rgba(41,168,168,0.25);
-    color: var(--teal);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 5px 12px;
-    border-radius: 100px;
-    margin-bottom: 16px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-  }
-  .hero-badge::before { content: '●'; font-size: 0.5rem; }
-  .hero h1 {
-    font-family: 'Lora', serif;
-    font-size: 2.6rem;
-    font-weight: 700;
-    color: var(--blue-deep);
-    line-height: 1.2;
-    margin-bottom: 8px;
-    letter-spacing: -0.02em;
-  }
-  .hero h1 span { color: var(--teal); }
-  .hero-subtitle {
-    font-size: 1rem;
-    color: var(--gray-500);
-    margin-bottom: 6px;
-    font-weight: 400;
-  }
-  .hero-kannada {
-    font-size: 0.88rem;
-    color: var(--gray-300);
-    margin-bottom: 24px;
-  }
-  .hero-desc {
-    font-size: 1.02rem;
-    color: var(--gray-700);
-    line-height: 1.7;
-    margin-bottom: 32px;
-    max-width: 460px;
-  }
-  .hero-actions {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 36px;
-  }
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--blue-mid);
-    color: var(--white);
-    padding: 14px 28px;
-    border-radius: 10px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
-    box-shadow: 0 4px 16px rgba(26,107,181,0.3);
-  }
-  .btn-primary:hover { background: var(--blue-deep); transform: translateY(-1px); }
-  .btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--white);
-    color: var(--blue-mid);
-    padding: 14px 24px;
-    border-radius: 10px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    text-decoration: none;
-    border: 1.5px solid var(--blue-mid);
-    transition: background 0.2s;
-  }
-  .btn-secondary:hover { background: var(--off-white); }
-  .hero-trust-row {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-  .trust-chip {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    background: var(--white);
-    border: 1px solid var(--gray-100);
-    border-radius: 8px;
-    padding: 8px 14px;
-    box-shadow: var(--shadow-sm);
-  }
-  .trust-chip .stars { color: #f59e0b; font-size: 0.75rem; }
-  .trust-chip .rating { font-weight: 700; font-size: 0.9rem; color: var(--gray-900); }
-  .trust-chip .source { font-size: 0.72rem; color: var(--gray-500); }
-  .hero-visual {
-    position: relative;
-  }
-  .hero-img-card {
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-lg);
-    position: relative;
-  }
-  .hero-img-card img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-    display: block;
-  }
-  .hero-img-overlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: linear-gradient(to top, rgba(13,79,139,0.85) 0%, transparent 100%);
-    padding: 24px;
-    color: white;
-  }
-  .hero-img-overlay h3 {
-    font-family: 'Lora', serif;
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 2px;
-  }
-  .hero-img-overlay p {
-    font-size: 0.8rem;
-    opacity: 0.85;
-  }
-  .hero-credential-pill {
-    position: absolute;
-    top: 16px;
-    right: -12px;
-    background: var(--white);
-    border-radius: 10px;
-    padding: 10px 14px;
-    box-shadow: var(--shadow-md);
-    font-size: 0.78rem;
-    line-height: 1.4;
-  }
-  .hero-credential-pill strong {
-    display: block;
-    color: var(--blue-deep);
-    font-weight: 700;
-    font-size: 0.82rem;
-  }
-  .hero-credential-pill span { color: var(--gray-500); }
-  .kmc-badge {
-    position: absolute;
-    top: 80px;
-    right: -12px;
-    background: var(--teal);
-    color: white;
-    border-radius: 8px;
-    padding: 6px 12px;
-    font-size: 0.7rem;
-    font-weight: 600;
-    box-shadow: var(--shadow-sm);
-  }
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
 
-  /* ── SECTION COMMON ── */
-  section { padding: 72px 24px; }
-  .section-inner { max-width: 1200px; margin: 0 auto; }
-  .section-header { text-align: center; margin-bottom: 48px; }
-  .section-label {
-    display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--teal);
-    margin-bottom: 10px;
-  }
-  .section-title {
-    font-family: 'Lora', serif;
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--blue-deep);
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-    margin-bottom: 12px;
-  }
-  .section-desc {
-    font-size: 1rem;
-    color: var(--gray-500);
-    max-width: 540px;
-    margin: 0 auto;
-    line-height: 1.65;
-  }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
 
-  /* ── CREDENTIALS BAR (auto-scroll ticker) ── */
-  .cred-bar {
-    background: var(--blue-deep);
-    padding: 0;
-    overflow: hidden;
-    position: relative;
-  }
-  .cred-bar::before,
-  .cred-bar::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 80px;
-    z-index: 2;
-    pointer-events: none;
-  }
-  .cred-bar::before {
-    left: 0;
-    background: linear-gradient(to right, var(--blue-deep), transparent);
-  }
-  .cred-bar::after {
-    right: 0;
-    background: linear-gradient(to left, var(--blue-deep), transparent);
-  }
-  .cred-track-wrapper {
-    display: flex;
-    width: max-content;
-    animation: credScroll 28s linear infinite;
-  }
-  .cred-track-wrapper:hover { animation-play-state: paused; }
-  @keyframes credScroll {
-    0%   { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
-  .cred-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 18px 36px;
-    border-right: 1px solid rgba(255,255,255,0.1);
-    flex-shrink: 0;
-    color: white;
-    white-space: nowrap;
-  }
-  .cred-icon { font-size: 1.3rem; opacity: 0.85; }
-  .cred-text strong { display: block; font-size: 0.92rem; font-weight: 600; }
-  .cred-text span { font-size: 0.73rem; opacity: 0.7; }
+    .nav-logo-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
 
-  /* ── ABOUT ── */
-  .about { background: var(--off-white); }
-  .about-grid-new {
-    display: grid;
-    grid-template-columns: 1fr 420px;
-    gap: 56px;
-    align-items: start;
-  }
-  .about-clinic-thumbs {
-    display: flex;
-    gap: 10px;
-    margin-top: 24px;
-  }
-  .clinic-thumb {
-    flex: 1;
-    border-radius: 10px;
-    overflow: hidden;
-    height: 90px;
-    box-shadow: var(--shadow-sm);
-  }
-  .clinic-thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s;
-  }
-  .clinic-thumb:hover img { transform: scale(1.05); }
-  .about-doctor-col {
-    position: relative;
-  }
-  .doctor-photo-wrap {
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-lg);
-    position: relative;
-  }
-  .doctor-photo {
-    width: 100%;
-    height: 480px;
-    object-fit: cover;
-    object-position: center top;
-    display: block;
-  }
-  .doctor-name-card {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: linear-gradient(to top, rgba(13,79,139,0.92) 0%, rgba(13,79,139,0.6) 60%, transparent 100%);
-    padding: 32px 20px 20px;
-    color: white;
-  }
-  .doc-name {
-    font-family: 'Lora', serif;
-    font-size: 1.2rem;
-    font-weight: 700;
-    margin-bottom: 2px;
-  }
-  .doc-quals {
-    font-size: 0.82rem;
-    opacity: 0.9;
-    font-weight: 500;
-    margin-bottom: 1px;
-  }
-  .doc-role {
-    font-size: 0.78rem;
-    opacity: 0.75;
-    margin-bottom: 6px;
-  }
-  .doc-kmc {
-    display: inline-block;
-    font-size: 0.68rem;
-    font-weight: 600;
-    background: rgba(255,255,255,0.15);
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: 100px;
-    padding: 2px 10px;
-    letter-spacing: 0.04em;
-  }
-  .doctor-exp-badge {
-    position: absolute;
-    top: -14px;
-    right: -14px;
-    width: 80px;
-    height: 80px;
-    background: var(--teal);
-    border-radius: 50%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 16px rgba(41,168,168,0.4);
-    text-align: center;
-    color: white;
-    line-height: 1;
-  }
-  .exp-number {
-    font-family: 'Lora', serif;
-    font-size: 1.5rem;
-    font-weight: 700;
-  }
-  .exp-number sup { font-size: 0.65rem; vertical-align: super; }
-  .exp-label {
-    font-size: 0.55rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    opacity: 0.85;
-    margin-top: 2px;
-  }
-  @media (max-width: 900px) {
-    .about-grid-new { grid-template-columns: 1fr; }
-    .about-doctor-col { order: -1; }
-    .doctor-photo { height: 340px; }
-    .doctor-exp-badge { top: 10px; right: 10px; }
-  }
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: center;
-  }
-  .about-imgs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
-  .about-img-main {
-    grid-column: 1 / -1;
-    border-radius: var(--radius);
-    overflow: hidden;
-    box-shadow: var(--shadow-md);
-    height: 220px;
-  }
-  .about-img-main img, .about-img-sub img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  .about-img-sub {
-    border-radius: var(--radius);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    height: 150px;
-  }
-  /* .about-content {} */
-  .about-tagline {
-    font-family: 'Lora', serif;
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: var(--blue-deep);
-    line-height: 1.3;
-    margin-bottom: 16px;
-  }
-  .about-tagline em { color: var(--teal); font-style: normal; }
-  .about-body {
-    font-size: 0.96rem;
-    color: var(--gray-700);
-    line-height: 1.75;
-    margin-bottom: 24px;
-  }
-  .about-highlights {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin-bottom: 28px;
-  }
-  .highlight-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    font-size: 0.85rem;
-    color: var(--gray-700);
-  }
-  .highlight-item .icon {
-    width: 22px;
-    height: 22px;
-    background: rgba(41,168,168,0.12);
-    border-radius: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    font-size: 0.7rem;
-    color: var(--teal);
-    margin-top: 1px;
-  }
+    .nav-brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
 
+    .nav-brand-name {
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--blue-deep);
+      letter-spacing: -0.01em;
+    }
 
-  /* ── SERVICES ── */
-  .services { background: var(--white); }
-  .services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .service-card {
-    background: var(--white);
-    border: 1px solid var(--gray-100);
-    border-radius: var(--radius);
-    padding: 28px 24px;
-    transition: box-shadow 0.2s, border-color 0.2s, transform 0.15s;
-    position: relative;
-    overflow: hidden;
-  }
-  .service-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, var(--blue-mid), var(--teal));
-    opacity: 0;
-    transition: opacity 0.2s;
-  }
-  .service-card:hover {
-    box-shadow: var(--shadow-md);
-    border-color: rgba(26,107,181,0.2);
-    transform: translateY(-2px);
-  }
-  .service-card:hover::before { opacity: 1; }
-  .service-icon {
-    width: 44px;
-    height: 44px;
-    background: var(--gray-50);
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.3rem;
-    margin-bottom: 14px;
-  }
-  .service-category {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--teal);
-    margin-bottom: 6px;
-  }
-  .service-title {
-    font-family: 'Lora', serif;
-    font-size: 1.02rem;
-    font-weight: 600;
-    color: var(--blue-deep);
-    margin-bottom: 8px;
-  }
-  .service-items {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-  }
-  .service-items li {
-    font-size: 0.83rem;
-    color: var(--gray-500);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .service-items li::before {
-    content: '—';
-    color: var(--blue-light);
-    font-size: 0.7rem;
-    flex-shrink: 0;
-  }
+    .nav-brand-sub {
+      font-size: 0.68rem;
+      color: var(--gray-500);
+      font-weight: 400;
+      letter-spacing: 0.03em;
+    }
 
-  /* ── TIMINGS ── */
-  .timings { background: var(--gray-50); }
-  .timings-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 24px;
-  }
-  .timing-card {
-    background: var(--white);
-    border-radius: var(--radius);
-    padding: 28px 24px;
-    text-align: center;
-    box-shadow: var(--shadow-sm);
-    border: 1px solid var(--gray-100);
-  }
-  .timing-card.highlight {
-    border-color: var(--teal);
-    background: linear-gradient(135deg, #f0fbfb, var(--white));
-  }
-  .timing-day {
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--teal);
-    margin-bottom: 8px;
-  }
-  .timing-hours {
-    font-family: 'Lora', serif;
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: var(--blue-deep);
-    line-height: 1.5;
-  }
-  .timing-note {
-    font-size: 0.75rem;
-    color: var(--gray-300);
-    margin-top: 6px;
-  }
-  .timing-break {
-    font-size: 0.78rem;
-    color: var(--gray-500);
-    margin-top: 4px;
-  }
-  .contact-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    margin-top: 32px;
-  }
-  .contact-card {
-    background: var(--white);
-    border-radius: var(--radius);
-    padding: 28px 24px;
-    border: 1px solid var(--gray-100);
-    box-shadow: var(--shadow-sm);
-  }
-  .contact-card h3 {
-    font-family: 'Lora', serif;
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: var(--blue-deep);
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .contact-card .phone-number {
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: var(--blue-mid);
-    letter-spacing: -0.01em;
-    margin-bottom: 8px;
-    display: block;
-    text-decoration: none;
-  }
-  .contact-card .phone-number:hover { color: var(--blue-deep); }
-  .contact-card .address {
-    font-size: 0.88rem;
-    color: var(--gray-700);
-    line-height: 1.6;
-  }
-  .map-embed {
-    border-radius: var(--radius);
-    overflow: hidden;
-    border: 1px solid var(--gray-100);
-    box-shadow: var(--shadow-sm);
-    margin-top: 8px;
-    height: 200px;
-    background: var(--gray-50);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .map-placeholder {
-    text-align: center;
-    color: var(--gray-500);
-  }
-  .map-placeholder .map-icon { font-size: 2rem; margin-bottom: 8px; }
-  .map-placeholder a {
-    display: inline-block;
-    margin-top: 8px;
-    background: var(--blue-mid);
-    color: white;
-    padding: 8px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 600;
-  }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
 
-  /* ── REVIEWS ── */
-  .reviews { background: var(--white); }
-  .reviews-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .review-card {
-    background: var(--off-white);
-    border: 1px solid var(--gray-100);
-    border-radius: var(--radius);
-    padding: 24px;
-  }
-  .review-stars { color: #f59e0b; margin-bottom: 10px; font-size: 0.9rem; }
-  .review-text {
-    font-size: 0.88rem;
-    color: var(--gray-700);
-    line-height: 1.7;
-    margin-bottom: 14px;
-    font-style: italic;
-  }
-  .review-author {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--blue-deep);
-  }
-  .review-source { font-size: 0.7rem; color: var(--gray-300); font-weight: 400; }
-  .reviews-summary {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-bottom: 36px;
-  }
-  .rating-box {
-    background: var(--gray-50);
-    border: 1px solid var(--gray-100);
-    border-radius: var(--radius);
-    padding: 20px 24px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
-  .rating-big {
-    font-family: 'Lora', serif;
-    font-size: 2.4rem;
-    font-weight: 700;
-    color: var(--blue-deep);
-    line-height: 1;
-  }
-  .rating-details .stars { color: #f59e0b; font-size: 1rem; }
-  .rating-details .count { font-size: 0.78rem; color: var(--gray-500); margin-top: 2px; }
-  .rating-details .platform { font-size: 0.7rem; font-weight: 700; color: var(--gray-700); letter-spacing: 0.05em; }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--gray-700);
+      transition: color 0.2s;
+      letter-spacing: 0.01em;
+    }
 
-  /* ── FOOTER ── */
-  footer {
-    background: var(--gray-900);
-    color: rgba(255,255,255,0.7);
-    padding: 48px 24px 28px;
-  }
-  .footer-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .footer-top {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 48px;
-    margin-bottom: 40px;
-  }
-  .footer-brand h3 {
-    font-family: 'Lora', serif;
-    font-size: 1.2rem;
-    color: white;
-    margin-bottom: 8px;
-  }
-  .footer-brand p {
-    font-size: 0.82rem;
-    line-height: 1.65;
-    margin-bottom: 16px;
-  }
-  .footer-kmc {
-    font-size: 0.73rem;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 6px;
-    padding: 6px 12px;
-    display: inline-block;
-  }
-  .footer-col h4 {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,0.4);
-    margin-bottom: 14px;
-  }
-  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-  .footer-col ul li { font-size: 0.83rem; }
-  .footer-col ul li a { color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
-  .footer-col ul li a:hover { color: var(--teal-light); }
-  .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.06); margin-bottom: 20px; }
-  .footer-bottom {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 0.75rem;
-    opacity: 0.45;
-  }
+    .nav-links a:hover {
+      color: var(--blue-mid);
+    }
 
-  /* ── STICKY CALL BAR (mobile) ── */
-  .sticky-call {
-    display: none;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 200;
-    padding: 12px 16px;
-    background: var(--blue-deep);
-    box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
-  }
-  .sticky-call a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    background: var(--teal);
-    color: white;
-    padding: 14px;
-    border-radius: 10px;
-    font-weight: 700;
-    font-size: 1rem;
-    text-decoration: none;
-  }
+    .nav-cta {
+      background: var(--blue-mid);
+      color: var(--white) !important;
+      padding: 9px 20px;
+      border-radius: 8px;
+      font-weight: 600 !important;
+      transition: background 0.2s !important;
+    }
 
-  /* ── ENTRANCE ANIMATIONS ── */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(32px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-  }
-  @keyframes slideInLeft {
-    from { opacity: 0; transform: translateX(-40px); }
-    to { opacity: 1; transform: translateX(0); }
-  }
-  @keyframes slideInRight {
-    from { opacity: 0; transform: translateX(40px); }
-    to { opacity: 1; transform: translateX(0); }
-  }
-  @keyframes scaleIn {
-    from { opacity: 0; transform: scale(0.92); }
-    to { opacity: 1; transform: scale(1); }
-  }
-  @keyframes floatBadge {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-6px); }
-  }
-  @keyframes pulseRing {
-    0% { box-shadow: 0 0 0 0 rgba(41,168,168,0.4); }
-    70% { box-shadow: 0 0 0 12px rgba(41,168,168,0); }
-    100% { box-shadow: 0 0 0 0 rgba(41,168,168,0); }
-  }
-  @keyframes shimmer {
-    0% { background-position: -200% center; }
-    100% { background-position: 200% center; }
-  }
-  @keyframes countUp {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
+    .nav-cta:hover {
+      background: var(--blue-deep) !important;
+      color: var(--white) !important;
+    }
 
-  .anim { animation: fadeUp 0.65s cubic-bezier(0.22,1,0.36,1) both; }
-  .anim-d1 { animation-delay: 0.05s; }
-  .anim-d2 { animation-delay: 0.18s; }
-  .anim-d3 { animation-delay: 0.32s; }
-  .anim-d4 { animation-delay: 0.46s; }
-  .anim-d5 { animation-delay: 0.60s; }
+    .nav-phone-mini {
+      font-size: 0.82rem;
+      color: var(--teal);
+      font-weight: 600;
+    }
 
-  /* Floating badge animation */
-  .doctor-exp-badge {
-    animation: floatBadge 3s ease-in-out infinite;
-  }
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #f0f7ff 0%, #e8f4ff 50%, #f0fbfb 100%);
+      position: relative;
+      overflow: hidden;
+    }
 
-  /* Pulse on call buttons */
-  .btn-primary {
-    position: relative;
-  }
-  .btn-primary::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 10px;
-    animation: pulseRing 2.5s ease-out infinite;
-  }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(41, 168, 168, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
 
-  /* Nav link underline slide */
-  .nav-links a {
-    position: relative;
-  }
-  .nav-links a::after {
-    content: '';
-    position: absolute;
-    bottom: -3px;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background: var(--blue-mid);
-    border-radius: 2px;
-    transition: width 0.25s cubic-bezier(0.22,1,0.36,1);
-  }
-  .nav-links a:hover::after { width: 100%; }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 56px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
 
-  /* Hero badge shimmer */
-  .hero-badge {
-    background: linear-gradient(90deg,
-      rgba(41,168,168,0.1) 0%,
-      rgba(41,168,168,0.22) 50%,
-      rgba(41,168,168,0.1) 100%);
-    background-size: 200% auto;
-    animation: shimmer 3s linear infinite;
-  }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(41, 168, 168, 0.1);
+      border: 1px solid rgba(41, 168, 168, 0.25);
+      color: var(--teal);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
 
-  /* Trust chips hover lift */
-  .trust-chip {
-    transition: transform 0.2s cubic-bezier(0.22,1,0.36,1), box-shadow 0.2s;
-  }
-  .trust-chip:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
-  }
+    .hero-badge::before {
+      content: '●';
+      font-size: 0.5rem;
+    }
 
-  /* Hero image card zoom on hover */
-  .hero-img-card img {
-    transition: transform 0.6s cubic-bezier(0.22,1,0.36,1);
-  }
-  .hero-img-card:hover img {
-    transform: scale(1.04);
-  }
+    .hero h1 {
+      font-family: 'Lora', serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      line-height: 1.2;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
 
-  /* Credential pill float */
-  .hero-credential-pill {
-    animation: floatBadge 4s ease-in-out infinite;
-    animation-delay: 1s;
-  }
+    .hero h1 span {
+      color: var(--teal);
+    }
 
-  /* Why cards staggered number */
-  .why-num {
-    transition: color 0.3s, transform 0.3s;
-  }
-  .why-card:hover .why-num {
-    color: rgba(41,168,168,0.2);
-    transform: scale(1.15) translateY(-4px);
-  }
+    .hero-subtitle {
+      font-size: 1rem;
+      color: var(--gray-500);
+      margin-bottom: 6px;
+      font-weight: 400;
+    }
 
-  /* Service enquire arrow bounce */
-  .svc-enquire {
-    position: relative;
-    overflow: hidden;
-  }
-  /* svc-enquire underline removed */
+    .hero-kannada {
+      font-size: 0.88rem;
+      color: var(--gray-300);
+      margin-bottom: 24px;
+    }
 
-  /* Rating box count-up feel */
-  .rating-big {
-    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
-  }
-  .rating-box:hover .rating-big {
-    transform: scale(1.12);
-  }
+    .hero-desc {
+      font-size: 1.02rem;
+      color: var(--gray-700);
+      line-height: 1.7;
+      margin-bottom: 32px;
+      max-width: 460px;
+    }
 
-  /* Hours slot tag pulse on hover */
-  .hours-slot:hover .slot-tag {
-    transform: scale(1.05);
-    transition: transform 0.2s;
-  }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
 
-  /* Contact buttons enhanced */
-  .contact-btn-call,
-  .contact-btn-whatsapp {
-    position: relative;
-    overflow: hidden;
-  }
-  .contact-btn-call::before,
-  .contact-btn-whatsapp::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 0;
-    height: 0;
-    background: rgba(255,255,255,0.15);
-    border-radius: 50%;
-    transform: translate(-50%, -50%);
-    transition: width 0.5s, height 0.5s;
-  }
-  .contact-btn-call:hover::before,
-  .contact-btn-whatsapp:hover::before {
-    width: 400px;
-    height: 400px;
-  }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--blue-mid);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 16px rgba(26, 107, 181, 0.3);
+    }
 
-  /* Review card slide */
-  .review-card {
-    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s;
-  }
-  .review-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-md);
-  }
+    .btn-primary:hover {
+      background: var(--blue-deep);
+      transform: translateY(-1px);
+    }
 
-  /* Footer links */
-  .footer-col ul li a {
-    position: relative;
-    padding-left: 0;
-    transition: color 0.2s, padding-left 0.2s;
-  }
-  .footer-col ul li a:hover {
-    padding-left: 6px;
-  }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      color: var(--blue-mid);
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1.5px solid var(--blue-mid);
+      transition: background 0.2s;
+    }
 
-  /* Smooth section reveal class (applied via JS) */
-  .reveal {
-    opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1);
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  .reveal-left {
-    opacity: 0;
-    transform: translateX(-32px);
-    transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1);
-  }
-  .reveal-left.visible {
-    opacity: 1;
-    transform: translateX(0);
-  }
-  .reveal-right {
-    opacity: 0;
-    transform: translateX(32px);
-    transition: opacity 0.7s cubic-bezier(0.22,1,0.36,1), transform 0.7s cubic-bezier(0.22,1,0.36,1);
-  }
-  .reveal-right.visible {
-    opacity: 1;
-    transform: translateX(0);
-  }
-  .reveal-scale {
-    opacity: 0;
-    transform: scale(0.94);
-    transition: opacity 0.6s cubic-bezier(0.22,1,0.36,1), transform 0.6s cubic-bezier(0.22,1,0.36,1);
-  }
-  .reveal-scale.visible {
-    opacity: 1;
-    transform: scale(1);
-  }
+    .btn-secondary:hover {
+      background: var(--off-white);
+    }
 
-  /* ── RESPONSIVE ── */
-  @media (max-width: 900px) {
-    .hero-inner { grid-template-columns: 1fr; gap: 32px; }
-    .hero h1 { font-size: 2rem; }
-    .hero-credential-pill, .kmc-badge { display: none; }
-    .about-grid { grid-template-columns: 1fr; }
-    .about-imgs { order: -1; }
-    .services-grid { grid-template-columns: repeat(2, 1fr); }
-    .daycare-inner { grid-template-columns: 1fr; }
-    .daycare-imgs { order: -1; }
-    .timings-grid { grid-template-columns: 1fr; }
-    .contact-row { grid-template-columns: 1fr; }
-    .reviews-grid { grid-template-columns: 1fr; }
-    .reviews-summary { grid-template-columns: 1fr; }
-    .footer-top { grid-template-columns: 1fr; gap: 28px; }
-    .nav-links { display: none; }
-    .sticky-call { display: block; }
-    body { padding-bottom: 80px; }
-    .cred-bar-inner { gap: 0; }
-    .cred-item { padding: 14px 20px; }
-  }
-  @media (max-width: 600px) {
-    .services-grid { grid-template-columns: 1fr; }
-    section { padding: 52px 16px; }
-    .hero-inner { padding: 40px 16px 32px; }
-    .hero-actions { flex-direction: column; }
-    .btn-primary, .btn-secondary { justify-content: center; }
-    .about-highlights { grid-template-columns: 1fr; }
-    .daycare-features { grid-template-columns: 1fr; }
-    .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
-  }
+    .hero-trust-row {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
 
-  /* ── NEW SERVICES LAYOUT ── */
-  .services { background: var(--gray-50); }
-  .services-header-row {
-    margin-bottom: 44px;
-  }
-  .services-main-title {
-    font-family: 'Lora', serif;
-    font-size: 2.2rem;
-    font-weight: 700;
-    color: var(--gray-900);
-    line-height: 1.2;
-    margin: 10px 0 12px;
-    letter-spacing: -0.02em;
-  }
-  .services-main-desc {
-    font-size: 0.96rem;
-    color: var(--gray-500);
-    max-width: 480px;
-    line-height: 1.65;
-  }
-  .services-grid-new {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-  }
-  .svc-card {
-    background: var(--white);
-    border-radius: 16px;
-    border: 1.5px solid var(--gray-100);
-    padding: 28px 24px 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    position: relative;
-    overflow: hidden;
-    transition: box-shadow 0.35s cubic-bezier(0.22,1,0.36,1), transform 0.35s cubic-bezier(0.22,1,0.36,1), border-color 0.35s;
-  }
-  /* Top progress line — slides left to right on hover */
-  .svc-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 0%;
-    height: 3px;
-    background: linear-gradient(90deg, var(--blue-mid), var(--teal));
-    border-radius: 0 3px 3px 0;
-    transition: width 0.5s cubic-bezier(0.22,1,0.36,1);
-    z-index: 2;
-  }
-  .svc-card:hover::before {
-    width: 100%;
-  }
-  .svc-card:hover {
-    box-shadow: 0 8px 32px rgba(13,79,139,0.13);
-    transform: translateY(-3px);
-    border-color: rgba(41,168,168,0.25);
-  }
-  /* .svc-card-highlight removed — all cards uniform white */
-  .svc-card-highlight {
-    border-color: rgba(41,168,168,0.25);
-    background: #f0fbfb;
-  }
-  .svc-icon-wrap {
-    width: 68px;
-    height: 68px;
-    border-radius: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.8rem;
-    margin-bottom: 20px;
-    flex-shrink: 0;
-    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
-  }
-  .svc-card:hover .svc-icon-wrap {
-    transform: scale(1.08);
-  }
-  .svc-green  { background: #e8f5e9; }
-  .svc-orange { background: #fff3e0; }
-  .svc-purple { background: #f3e5f5; }
-  .svc-blue   { background: #e3f2fd; }
-  .svc-teal   { background: #e0f7fa; }
-  .svc-cyan   { background: rgba(41,168,168,0.1); }
-  .svc-body { flex: 1; }
-  .svc-cat {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--gray-400, #90a4ae);
-    margin-bottom: 6px;
-  }
-  .svc-title {
-    font-family: 'Lora', serif;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--gray-900);
-    margin-bottom: 16px;
-    line-height: 1.3;
-  }
-  .svc-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-bottom: 24px;
-  }
-  .svc-list li {
-    font-size: 0.88rem;
-    color: var(--gray-500);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    line-height: 1.5;
-    transition: color 0.25s, transform 0.25s cubic-bezier(0.22,1,0.36,1);
-  }
-  .svc-card:hover .svc-list li {
-    color: var(--gray-700);
-  }
-  .svc-card:hover .svc-list li:nth-child(1) { transform: translateX(4px); transition-delay: 0.03s; }
-  .svc-card:hover .svc-list li:nth-child(2) { transform: translateX(4px); transition-delay: 0.07s; }
-  .svc-card:hover .svc-list li:nth-child(3) { transform: translateX(4px); transition-delay: 0.11s; }
-  .svc-card:hover .svc-list li:nth-child(4) { transform: translateX(4px); transition-delay: 0.15s; }
-  .svc-list li::before {
-    content: '';
-    width: 8px;
-    height: 8px;
-    min-width: 8px;
-    border-radius: 50%;
-    background: var(--teal);
-    opacity: 0.45;
-    flex-shrink: 0;
-    transition: opacity 0.25s, transform 0.25s cubic-bezier(0.22,1,0.36,1), background 0.25s;
-  }
-  .svc-card:hover .svc-list li::before {
-    opacity: 1;
-    transform: scale(1.25);
-    background: var(--blue-mid);
-  }
-  .svc-card:hover .svc-list li:nth-child(1)::before { transition-delay: 0.03s; }
-  .svc-card:hover .svc-list li:nth-child(2)::before { transition-delay: 0.07s; }
-  .svc-card:hover .svc-list li:nth-child(3)::before { transition-delay: 0.11s; }
-  .svc-card:hover .svc-list li:nth-child(4)::before { transition-delay: 0.15s; }
-  .svc-enquire {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: var(--teal);
-    font-size: 0.88rem;
-    font-weight: 700;
-    text-decoration: none;
-    padding-top: 18px;
-    margin-top: auto;
-    border-top: 1px solid var(--gray-100);
-    letter-spacing: 0.01em;
-    transition: gap 0.3s cubic-bezier(0.22,1,0.36,1), color 0.2s;
-  }
-  .svc-enquire:hover { gap: 12px; color: var(--blue-deep); }
+    .trust-chip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--white);
+      border: 1px solid var(--gray-100);
+      border-radius: 8px;
+      padding: 8px 14px;
+      box-shadow: var(--shadow-sm);
+    }
 
-  /* ── HOURS & LOCATION ── */
-  .timings { background: #faf9f6; }
-  .hours-location-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
-    align-items: start;
-  }
-  .hours-title {
-    font-family: 'Lora', serif;
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--gray-900);
-    margin: 10px 0 28px;
-    letter-spacing: -0.01em;
-  }
-  .hours-block { margin-bottom: 4px; }
-  .hours-day-label {
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--gray-900);
-    margin-bottom: 10px;
-  }
-  .hours-slots { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
-  .hours-slot {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .slot-tag {
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    padding: 3px 9px;
-    border-radius: 100px;
-  }
-  .morning .slot-tag { background: #e8f5f0; color: #2e7d5e; }
-  .evening .slot-tag { background: #e8f0fb; color: #2d5a8e; }
-  .slot-time { font-size: 0.92rem; color: var(--gray-700); font-weight: 500; }
-  .hours-divider { border: none; border-top: 1px solid var(--gray-100); margin: 16px 0; }
-  .hours-fee-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: var(--white);
-    border: 1px solid var(--gray-100);
-    border-radius: 10px;
-    padding: 14px 18px;
-    margin-bottom: 20px;
-  }
-  .hours-fee-label { font-size: 0.85rem; color: var(--gray-500); font-weight: 500; }
-  .hours-fee-amount { font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 700; color: var(--blue-deep); }
-  .hours-address-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    background: var(--white);
-    border: 1px solid var(--gray-100);
-    border-radius: 12px;
-    padding: 16px 18px;
-  }
-  .hac-icon { font-size: 1.2rem; margin-top: 2px; }
-  .hac-name { font-size: 0.88rem; font-weight: 700; color: var(--gray-900); margin-bottom: 4px; }
-  .hac-addr { font-size: 0.8rem; color: var(--gray-500); line-height: 1.55; }
-  .map-col { position: relative; }
-  .map-open-btn-wrap {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    z-index: 10;
-  }
-  .map-open-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    background: var(--white);
-    color: var(--blue-mid);
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 7px 14px;
-    border-radius: 8px;
-    text-decoration: none;
-    box-shadow: var(--shadow-md);
-    transition: background 0.2s;
-  }
-  .map-open-btn:hover { background: var(--off-white); }
-  .map-iframe {
-    width: 100%;
-    height: 420px;
-    border-radius: 16px;
-    border: 1px solid var(--gray-100);
-    box-shadow: var(--shadow-md);
-    display: block;
-  }
+    .trust-chip .stars {
+      color: #f59e0b;
+      font-size: 0.75rem;
+    }
 
-  /* ── CONTACT SECTION ── */
-  .contact-section { padding: 0; }
-  .contact-bg {
-    background: linear-gradient(135deg, #0d4f8b 0%, #0a3d6e 50%, #0d5555 100%);
-    padding: 72px 24px;
-    position: relative;
-    overflow: hidden;
-  }
-  .contact-bg::before {
-    content: '';
-    position: absolute;
-    width: 400px;
-    height: 400px;
-    border-radius: 50%;
-    background: rgba(255,255,255,0.03);
-    top: -100px;
-    left: -100px;
-  }
-  .contact-bg::after {
-    content: '';
-    position: absolute;
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    background: rgba(41,168,168,0.06);
-    bottom: -80px;
-    right: 10%;
-  }
-  .contact-content {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
-    align-items: center;
-    position: relative;
-    z-index: 1;
-  }
-  .contact-heading {
-    font-family: 'Lora', serif;
-    font-size: 2.2rem;
-    font-weight: 700;
-    color: white;
-    line-height: 1.2;
-    margin-bottom: 16px;
-    letter-spacing: -0.01em;
-  }
-  .contact-sub {
-    font-size: 0.96rem;
-    color: rgba(255,255,255,0.75);
-    line-height: 1.7;
-    margin-bottom: 20px;
-    max-width: 440px;
-  }
-  .contact-note {
-    background: rgba(255,255,255,0.07);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 10px;
-    padding: 14px 18px;
-    font-size: 0.82rem;
-    color: rgba(255,255,255,0.65);
-    line-height: 1.6;
-    max-width: 420px;
-  }
-  .contact-right {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-  }
-  .contact-btn-call {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: white;
-    color: var(--blue-deep);
-    padding: 18px 32px;
-    border-radius: 12px;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-  }
-  .contact-btn-call:hover { background: var(--off-white); transform: translateY(-1px); }
-  .contact-btn-whatsapp {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: #25d366;
-    color: white;
-    padding: 18px 32px;
-    border-radius: 12px;
-    font-size: 1rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
-    box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-  }
-  .contact-btn-whatsapp:hover { background: #1ebe5d; transform: translateY(-1px); }
+    .trust-chip .rating {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--gray-900);
+    }
 
-  @media (max-width: 900px) {
-    .services-grid-new { grid-template-columns: repeat(2, 1fr); }
-    .hours-location-grid { grid-template-columns: 1fr; }
-    .map-iframe { height: 300px; }
-    .contact-content { grid-template-columns: 1fr; gap: 32px; }
-    .contact-heading { font-size: 1.7rem; }
-  }
-  @media (max-width: 600px) {
-    .services-grid-new { grid-template-columns: 1fr; }
-  }
+    .trust-chip .source {
+      font-size: 0.72rem;
+      color: var(--gray-500);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-img-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .hero-img-card img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-img-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(13, 79, 139, 0.85) 0%, transparent 100%);
+      padding: 24px;
+      color: white;
+    }
+
+    .hero-img-overlay h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .hero-img-overlay p {
+      font-size: 0.8rem;
+      opacity: 0.85;
+    }
+
+    .hero-credential-pill {
+      position: absolute;
+      top: 16px;
+      right: -12px;
+      background: var(--white);
+      border-radius: 10px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow-md);
+      font-size: 0.78rem;
+      line-height: 1.4;
+    }
+
+    .hero-credential-pill strong {
+      display: block;
+      color: var(--blue-deep);
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .hero-credential-pill span {
+      color: var(--gray-500);
+    }
+
+    .kmc-badge {
+      position: absolute;
+      top: 80px;
+      right: -12px;
+      background: var(--teal);
+      color: white;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ── SECTION COMMON ── */
+    section {
+      padding: 72px 24px;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Lora', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--gray-500);
+      max-width: 540px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+
+    /* ── CREDENTIALS BAR (auto-scroll ticker) ── */
+    .cred-bar {
+      background: var(--blue-deep);
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .cred-bar::before,
+    .cred-bar::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 80px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .cred-bar::before {
+      left: 0;
+      background: linear-gradient(to right, var(--blue-deep), transparent);
+    }
+
+    .cred-bar::after {
+      right: 0;
+      background: linear-gradient(to left, var(--blue-deep), transparent);
+    }
+
+    .cred-track-wrapper {
+      display: flex;
+      width: max-content;
+      animation: credScroll 28s linear infinite;
+    }
+
+    .cred-track-wrapper:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes credScroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .cred-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 18px 36px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      flex-shrink: 0;
+      color: white;
+      white-space: nowrap;
+    }
+
+    .cred-icon {
+      font-size: 1.3rem;
+      opacity: 0.85;
+    }
+
+    .cred-text strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .cred-text span {
+      font-size: 0.73rem;
+      opacity: 0.7;
+    }
+
+    /* ── ABOUT ── */
+    .about {
+      background: var(--off-white);
+    }
+
+    .about-grid-new {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .about-clinic-thumbs {
+      display: flex;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .clinic-thumb {
+      flex: 1;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 90px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .clinic-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .clinic-thumb:hover img {
+      transform: scale(1.05);
+    }
+
+    .about-doctor-col {
+      position: relative;
+    }
+
+    .doctor-photo-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .doctor-photo {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .doctor-name-card {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(13, 79, 139, 0.92) 0%, rgba(13, 79, 139, 0.6) 60%, transparent 100%);
+      padding: 32px 20px 20px;
+      color: white;
+    }
+
+    .doc-name {
+      font-family: 'Lora', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .doc-quals {
+      font-size: 0.82rem;
+      opacity: 0.9;
+      font-weight: 500;
+      margin-bottom: 1px;
+    }
+
+    .doc-role {
+      font-size: 0.78rem;
+      opacity: 0.75;
+      margin-bottom: 6px;
+    }
+
+    .doc-kmc {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 100px;
+      padding: 2px 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .doctor-exp-badge {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 80px;
+      height: 80px;
+      background: var(--teal);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(41, 168, 168, 0.4);
+      text-align: center;
+      color: white;
+      line-height: 1;
+    }
+
+    .exp-number {
+      font-family: 'Lora', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .exp-number sup {
+      font-size: 0.65rem;
+      vertical-align: super;
+    }
+
+    .exp-label {
+      font-size: 0.55rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 900px) {
+      .about-grid-new {
+        grid-template-columns: 1fr;
+      }
+
+      .about-doctor-col {
+        order: -1;
+      }
+
+      .doctor-photo {
+        height: 340px;
+      }
+
+      .doctor-exp-badge {
+        top: 10px;
+        right: 10px;
+      }
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-imgs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .about-img-main {
+      grid-column: 1 / -1;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      height: 220px;
+    }
+
+    .about-img-main img,
+    .about-img-sub img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-img-sub {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      height: 150px;
+    }
+
+    /* .about-content {} */
+    .about-tagline {
+      font-family: 'Lora', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+
+    .about-tagline em {
+      color: var(--teal);
+      font-style: normal;
+    }
+
+    .about-body {
+      font-size: 0.96rem;
+      color: var(--gray-700);
+      line-height: 1.75;
+      margin-bottom: 24px;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--gray-700);
+    }
+
+    .highlight-item .icon {
+      width: 22px;
+      height: 22px;
+      background: rgba(41, 168, 168, 0.12);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.7rem;
+      color: var(--teal);
+      margin-top: 1px;
+    }
 
 
-  /* ── WHY SECTION ── */
-  .why-section { background: var(--white); }
-  .why-header { margin-bottom: 44px; }
-  .why-title {
-    font-family: 'Lora', serif;
-    font-size: 2.2rem;
-    font-weight: 700;
-    color: var(--gray-900);
-    line-height: 1.2;
-    margin-top: 10px;
-    letter-spacing: -0.02em;
-  }
-  .why-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .why-card {
-    background: var(--gray-50);
-    border: 1px solid var(--gray-100);
-    border-radius: 16px;
-    padding: 28px 24px;
-    position: relative;
-    overflow: hidden;
-    transition: box-shadow 0.2s, transform 0.15s;
-  }
-  .why-card:hover {
-    box-shadow: var(--shadow-md);
-    transform: translateY(-2px);
-  }
-  .why-num {
-    position: absolute;
-    top: 16px;
-    right: 20px;
-    font-family: 'Lora', serif;
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: var(--gray-100);
-    line-height: 1;
-    letter-spacing: -0.02em;
-  }
-  .why-icon-wrap {
-    width: 52px;
-    height: 52px;
-    background: rgba(41,168,168,0.1);
-    border-radius: 13px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.4rem;
-    margin-bottom: 16px;
-  }
-  .why-card-title {
-    font-size: 0.98rem;
-    font-weight: 700;
-    color: var(--gray-900);
-    margin-bottom: 8px;
-    line-height: 1.3;
-  }
-  .why-card-desc {
-    font-size: 0.83rem;
-    color: var(--gray-500);
-    line-height: 1.6;
-  }
-  @media (max-width: 900px) {
-    .why-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 600px) {
-    .why-grid { grid-template-columns: 1fr; }
-    .why-title { font-size: 1.7rem; }
-  }
+    /* ── SERVICES ── */
+    .services {
+      background: var(--white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--gray-100);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: box-shadow 0.2s, border-color 0.2s, transform 0.15s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue-mid), var(--teal));
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(26, 107, 181, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--gray-50);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    .service-category {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    .service-title {
+      font-family: 'Lora', serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+      margin-bottom: 8px;
+    }
+
+    .service-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .service-items li {
+      font-size: 0.83rem;
+      color: var(--gray-500);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .service-items li::before {
+      content: '—';
+      color: var(--blue-light);
+      font-size: 0.7rem;
+      flex-shrink: 0;
+    }
+
+    /* ── TIMINGS ── */
+    .timings {
+      background: var(--gray-50);
+    }
+
+    .timings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 24px;
+    }
+
+    .timing-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--gray-100);
+    }
+
+    .timing-card.highlight {
+      border-color: var(--teal);
+      background: linear-gradient(135deg, #f0fbfb, var(--white));
+    }
+
+    .timing-day {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .timing-hours {
+      font-family: 'Lora', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+      line-height: 1.5;
+    }
+
+    .timing-note {
+      font-size: 0.75rem;
+      color: var(--gray-300);
+      margin-top: 6px;
+    }
+
+    .timing-break {
+      font-size: 0.78rem;
+      color: var(--gray-500);
+      margin-top: 4px;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      border: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-card .phone-number {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--blue-mid);
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .contact-card .phone-number:hover {
+      color: var(--blue-deep);
+    }
+
+    .contact-card .address {
+      font-size: 0.88rem;
+      color: var(--gray-700);
+      line-height: 1.6;
+    }
+
+    .map-embed {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-sm);
+      margin-top: 8px;
+      height: 200px;
+      background: var(--gray-50);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .map-placeholder {
+      text-align: center;
+      color: var(--gray-500);
+    }
+
+    .map-placeholder .map-icon {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .map-placeholder a {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--blue-mid);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* ── REVIEWS ── */
+    .reviews {
+      background: var(--white);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      background: var(--off-white);
+      border: 1px solid var(--gray-100);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .review-stars {
+      color: #f59e0b;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .review-text {
+      font-size: 0.88rem;
+      color: var(--gray-700);
+      line-height: 1.7;
+      margin-bottom: 14px;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+    }
+
+    .review-source {
+      font-size: 0.7rem;
+      color: var(--gray-300);
+      font-weight: 400;
+    }
+
+    .reviews-summary {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .rating-box {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-100);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .rating-big {
+      font-family: 'Lora', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      line-height: 1;
+    }
+
+    .rating-details .stars {
+      color: #f59e0b;
+      font-size: 1rem;
+    }
+
+    .rating-details .count {
+      font-size: 0.78rem;
+      color: var(--gray-500);
+      margin-top: 2px;
+    }
+
+    .rating-details .platform {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--gray-700);
+      letter-spacing: 0.05em;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--gray-900);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 48px 24px 28px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand h3 {
+      font-family: 'Lora', serif;
+      font-size: 1.2rem;
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p {
+      font-size: 0.82rem;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .footer-kmc {
+      font-size: 0.73rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      padding: 6px 12px;
+      display: inline-block;
+    }
+
+    .footer-col h4 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col ul li {
+      font-size: 0.83rem;
+    }
+
+    .footer-col ul li a {
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover {
+      color: var(--teal-light);
+    }
+
+    .footer-divider {
+      border: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      margin-bottom: 20px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      opacity: 0.45;
+    }
+
+    /* ── STICKY CALL BAR (mobile) ── */
+    .sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      padding: 12px 16px;
+      background: var(--blue-deep);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .sticky-call a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--teal);
+      color: white;
+      padding: 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    /* ── ENTRANCE ANIMATIONS ── */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(32px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes scaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.92);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes floatBadge {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes pulseRing {
+      0% {
+        box-shadow: 0 0 0 0 rgba(41, 168, 168, 0.4);
+      }
+
+      70% {
+        box-shadow: 0 0 0 12px rgba(41, 168, 168, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(41, 168, 168, 0);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -200% center;
+      }
+
+      100% {
+        background-position: 200% center;
+      }
+    }
+
+    @keyframes countUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .anim {
+      animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .anim-d1 {
+      animation-delay: 0.05s;
+    }
+
+    .anim-d2 {
+      animation-delay: 0.18s;
+    }
+
+    .anim-d3 {
+      animation-delay: 0.32s;
+    }
+
+    .anim-d4 {
+      animation-delay: 0.46s;
+    }
+
+    .anim-d5 {
+      animation-delay: 0.60s;
+    }
+
+    /* Floating badge animation */
+    .doctor-exp-badge {
+      animation: floatBadge 3s ease-in-out infinite;
+    }
+
+    /* Pulse on call buttons */
+    .btn-primary {
+      position: relative;
+    }
+
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      animation: pulseRing 2.5s ease-out infinite;
+    }
+
+    /* Nav link underline slide */
+    .nav-links a {
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--blue-mid);
+      border-radius: 2px;
+      transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Hero badge shimmer */
+    .hero-badge {
+      background: linear-gradient(90deg,
+          rgba(41, 168, 168, 0.1) 0%,
+          rgba(41, 168, 168, 0.22) 50%,
+          rgba(41, 168, 168, 0.1) 100%);
+      background-size: 200% auto;
+      animation: shimmer 3s linear infinite;
+    }
+
+    /* Trust chips hover lift */
+    .trust-chip {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s;
+    }
+
+    .trust-chip:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Hero image card zoom on hover */
+    .hero-img-card img {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-img-card:hover img {
+      transform: scale(1.04);
+    }
+
+    /* Credential pill float */
+    .hero-credential-pill {
+      animation: floatBadge 4s ease-in-out infinite;
+      animation-delay: 1s;
+    }
+
+    /* Why cards staggered number */
+    .why-num {
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .why-card:hover .why-num {
+      color: rgba(41, 168, 168, 0.2);
+      transform: scale(1.15) translateY(-4px);
+    }
+
+    /* Service enquire arrow bounce */
+    .svc-enquire {
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* svc-enquire underline removed */
+
+    /* Rating box count-up feel */
+    .rating-big {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .rating-box:hover .rating-big {
+      transform: scale(1.12);
+    }
+
+    /* Hours slot tag pulse on hover */
+    .hours-slot:hover .slot-tag {
+      transform: scale(1.05);
+      transition: transform 0.2s;
+    }
+
+    /* Contact buttons enhanced */
+    .contact-btn-call,
+    .contact-btn-whatsapp {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-btn-call::before,
+    .contact-btn-whatsapp::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: width 0.5s, height 0.5s;
+    }
+
+    .contact-btn-call:hover::before,
+    .contact-btn-whatsapp:hover::before {
+      width: 400px;
+      height: 400px;
+    }
+
+    /* Review card slide */
+    .review-card {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Footer links */
+    .footer-col ul li a {
+      position: relative;
+      padding-left: 0;
+      transition: color 0.2s, padding-left 0.2s;
+    }
+
+    .footer-col ul li a:hover {
+      padding-left: 6px;
+    }
+
+    /* Smooth section reveal class (applied via JS) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-32px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(32px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.94);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-scale.visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero-credential-pill,
+      .kmc-badge {
+        display: none;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-imgs {
+        order: -1;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .daycare-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .daycare-imgs {
+        order: -1;
+      }
+
+      .timings-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-row {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-summary {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .sticky-call {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 80px;
+      }
+
+      .cred-bar-inner {
+        gap: 0;
+      }
+
+      .cred-item {
+        padding: 14px 20px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 52px 16px;
+      }
+
+      .hero-inner {
+        padding: 40px 16px 32px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .btn-primary,
+      .btn-secondary {
+        justify-content: center;
+      }
+
+      .about-highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .daycare-features {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+      }
+    }
+
+    /* ── NEW SERVICES LAYOUT ── */
+    .services {
+      background: var(--gray-50);
+    }
+
+    .services-header-row {
+      margin-bottom: 44px;
+    }
+
+    .services-main-title {
+      font-family: 'Lora', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      line-height: 1.2;
+      margin: 10px 0 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .services-main-desc {
+      font-size: 0.96rem;
+      color: var(--gray-500);
+      max-width: 480px;
+      line-height: 1.65;
+    }
+
+    .services-grid-new {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .svc-card {
+      background: var(--white);
+      border-radius: 16px;
+      border: 1.5px solid var(--gray-100);
+      padding: 28px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s;
+    }
+
+    /* Top progress line — slides left to right on hover */
+    .svc-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue-mid), var(--teal));
+      border-radius: 0 3px 3px 0;
+      transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 2;
+    }
+
+    .svc-card:hover::before {
+      width: 100%;
+    }
+
+    .svc-card:hover {
+      box-shadow: 0 8px 32px rgba(13, 79, 139, 0.13);
+      transform: translateY(-3px);
+      border-color: rgba(41, 168, 168, 0.25);
+    }
+
+    /* .svc-card-highlight removed — all cards uniform white */
+    .svc-card-highlight {
+      border-color: rgba(41, 168, 168, 0.25);
+      background: #f0fbfb;
+    }
+
+    .svc-icon-wrap {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      flex-shrink: 0;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .svc-card:hover .svc-icon-wrap {
+      transform: scale(1.08);
+    }
+
+    .svc-green {
+      background: #e8f5e9;
+    }
+
+    .svc-orange {
+      background: #fff3e0;
+    }
+
+    .svc-purple {
+      background: #f3e5f5;
+    }
+
+    .svc-blue {
+      background: #e3f2fd;
+    }
+
+    .svc-teal {
+      background: #e0f7fa;
+    }
+
+    .svc-cyan {
+      background: rgba(41, 168, 168, 0.1);
+    }
+
+    .svc-body {
+      flex: 1;
+    }
+
+    .svc-cat {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray-400, #90a4ae);
+      margin-bottom: 6px;
+    }
+
+    .svc-title {
+      font-family: 'Lora', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .svc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .svc-list li {
+      font-size: 0.88rem;
+      color: var(--gray-500);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      line-height: 1.5;
+      transition: color 0.25s, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .svc-card:hover .svc-list li {
+      color: var(--gray-700);
+    }
+
+    .svc-card:hover .svc-list li:nth-child(1) {
+      transform: translateX(4px);
+      transition-delay: 0.03s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(2) {
+      transform: translateX(4px);
+      transition-delay: 0.07s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(3) {
+      transform: translateX(4px);
+      transition-delay: 0.11s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(4) {
+      transform: translateX(4px);
+      transition-delay: 0.15s;
+    }
+
+    .svc-list li::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      min-width: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      opacity: 0.45;
+      flex-shrink: 0;
+      transition: opacity 0.25s, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s;
+    }
+
+    .svc-card:hover .svc-list li::before {
+      opacity: 1;
+      transform: scale(1.25);
+      background: var(--blue-mid);
+    }
+
+    .svc-card:hover .svc-list li:nth-child(1)::before {
+      transition-delay: 0.03s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(2)::before {
+      transition-delay: 0.07s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(3)::before {
+      transition-delay: 0.11s;
+    }
+
+    .svc-card:hover .svc-list li:nth-child(4)::before {
+      transition-delay: 0.15s;
+    }
+
+    .svc-enquire {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--teal);
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding-top: 18px;
+      margin-top: auto;
+      border-top: 1px solid var(--gray-100);
+      letter-spacing: 0.01em;
+      transition: gap 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s;
+    }
+
+    .svc-enquire:hover {
+      gap: 12px;
+      color: var(--blue-deep);
+    }
+
+    /* ── HOURS & LOCATION ── */
+    .timings {
+      background: #faf9f6;
+    }
+
+    .hours-location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .hours-title {
+      font-family: 'Lora', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin: 10px 0 28px;
+      letter-spacing: -0.01em;
+    }
+
+    .hours-block {
+      margin-bottom: 4px;
+    }
+
+    .hours-day-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gray-900);
+      margin-bottom: 10px;
+    }
+
+    .hours-slots {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .hours-slot {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slot-tag {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 100px;
+    }
+
+    .morning .slot-tag {
+      background: #e8f5f0;
+      color: #2e7d5e;
+    }
+
+    .evening .slot-tag {
+      background: #e8f0fb;
+      color: #2d5a8e;
+    }
+
+    .slot-time {
+      font-size: 0.92rem;
+      color: var(--gray-700);
+      font-weight: 500;
+    }
+
+    .hours-divider {
+      border: none;
+      border-top: 1px solid var(--gray-100);
+      margin: 16px 0;
+    }
+
+    .hours-fee-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--white);
+      border: 1px solid var(--gray-100);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+    }
+
+    .hours-fee-label {
+      font-size: 0.85rem;
+      color: var(--gray-500);
+      font-weight: 500;
+    }
+
+    .hours-fee-amount {
+      font-family: 'Lora', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .hours-address-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--white);
+      border: 1px solid var(--gray-100);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .hac-icon {
+      font-size: 1.2rem;
+      margin-top: 2px;
+    }
+
+    .hac-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 4px;
+    }
+
+    .hac-addr {
+      font-size: 0.8rem;
+      color: var(--gray-500);
+      line-height: 1.55;
+    }
+
+    .map-col {
+      position: relative;
+    }
+
+    .map-open-btn-wrap {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 10;
+    }
+
+    .map-open-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--white);
+      color: var(--blue-mid);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: var(--shadow-md);
+      transition: background 0.2s;
+    }
+
+    .map-open-btn:hover {
+      background: var(--off-white);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 420px;
+      border-radius: 16px;
+      border: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-md);
+      display: block;
+    }
+
+    /* ── CONTACT SECTION ── */
+    .contact-section {
+      padding: 0;
+    }
+
+    .contact-bg {
+      background: linear-gradient(135deg, #0d4f8b 0%, #0a3d6e 50%, #0d5555 100%);
+      padding: 72px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-bg::before {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.03);
+      top: -100px;
+      left: -100px;
+    }
+
+    .contact-bg::after {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: rgba(41, 168, 168, 0.06);
+      bottom: -80px;
+      right: 10%;
+    }
+
+    .contact-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-heading {
+      font-family: 'Lora', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: white;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .contact-sub {
+      font-size: 0.96rem;
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      max-width: 440px;
+    }
+
+    .contact-note {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.6;
+      max-width: 420px;
+    }
+
+    .contact-right {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-btn-call {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: white;
+      color: var(--blue-deep);
+      padding: 18px 32px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .contact-btn-call:hover {
+      background: var(--off-white);
+      transform: translateY(-1px);
+    }
+
+    .contact-btn-whatsapp {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #25d366;
+      color: white;
+      padding: 18px 32px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+    }
+
+    .contact-btn-whatsapp:hover {
+      background: #1ebe5d;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 900px) {
+      .services-grid-new {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hours-location-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .map-iframe {
+        height: 300px;
+      }
+
+      .contact-content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact-heading {
+        font-size: 1.7rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .services-grid-new {
+        grid-template-columns: 1fr;
+      }
+    }
 
 
-  /* ── SCROLL PROGRESS BAR ── */
-  #scroll-progress-bar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 0%;
-    height: 3px;
-    z-index: 9999;
-    background: linear-gradient(90deg, #1a6bb5 0%, #29a8a8 50%, #f59e0b 100%);
-    background-size: 200% 100%;
-    animation: progressShimmer 3s linear infinite;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(41,168,168,0.5);
-  }
-  @keyframes progressShimmer {
-    0%   { background-position: 0% center; }
-    100% { background-position: 200% center; }
-  }
+    /* ── WHY SECTION ── */
+    .why-section {
+      background: var(--white);
+    }
+
+    .why-header {
+      margin-bottom: 44px;
+    }
+
+    .why-title {
+      font-family: 'Lora', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      line-height: 1.2;
+      margin-top: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      background: var(--gray-50);
+      border: 1px solid var(--gray-100);
+      border-radius: 16px;
+      padding: 28px 24px;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.15s;
+    }
+
+    .why-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .why-num {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-family: 'Lora', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gray-100);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .why-icon-wrap {
+      width: 52px;
+      height: 52px;
+      background: rgba(41, 168, 168, 0.1);
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .why-card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .why-card-desc {
+      font-size: 0.83rem;
+      color: var(--gray-500);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 900px) {
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-title {
+        font-size: 1.7rem;
+      }
+    }
 
 
-  /* ── SECTION LABEL PILL ── */
-  .section-label-pill {
-    display: inline-block;
-    background: rgba(41,168,168,0.1);
-    color: var(--teal);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 6px 16px;
-    border-radius: 100px;
-    margin-bottom: 14px;
-  }
+    /* ── SCROLL PROGRESS BAR ── */
+    #scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      z-index: 9999;
+      background: linear-gradient(90deg, #1a6bb5 0%, #29a8a8 50%, #f59e0b 100%);
+      background-size: 200% 100%;
+      animation: progressShimmer 3s linear infinite;
+      transition: width 0.1s linear;
+      box-shadow: 0 0 8px rgba(41, 168, 168, 0.5);
+    }
+
+    @keyframes progressShimmer {
+      0% {
+        background-position: 0% center;
+      }
+
+      100% {
+        background-position: 200% center;
+      }
+    }
 
 
-  /* ── NAV ACTIVE STATE ── */
-  .nav-links a.nav-active {
-    color: var(--blue-mid) !important;
-    font-weight: 600;
-  }
-  .nav-links a.nav-active::after {
-    width: 100% !important;
-    background: var(--teal);
-  }
+    /* ── SECTION LABEL PILL ── */
+    .section-label-pill {
+      display: inline-block;
+      background: rgba(41, 168, 168, 0.1);
+      color: var(--teal);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 14px;
+    }
 
-</style>
+
+    /* ── NAV ACTIVE STATE ── */
+    .nav-links a.nav-active {
+      color: var(--blue-mid) !important;
+      font-weight: 600;
+    }
+
+    .nav-links a.nav-active::after {
+      width: 100% !important;
+      background: var(--teal);
+    }
+
+    /* MOBILE MENU */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 26px;
+      cursor: pointer;
+      color: var(--blue-deep);
+    }
+
+    @media (max-width:900px) {
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #0d4f8b;
+        flex-direction: column;
+        transform: translateY(-20px);
+        opacity: 0;
+        transition: 0.3s;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links li {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 18px;
+        color: white;
+        font-size: 16px;
+      }
+
+      .nav-cta {
+        margin: 12px;
+        text-align: center;
+      }
+
+    }
+  </style>
 </head>
+
 <body>
 
-<!-- SCROLL PROGRESS BAR -->
-<div id="scroll-progress-bar"></div>
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scroll-progress-bar"></div>
 
-<!-- HEADER -->
-<header>
-  <nav>
-    <a href="#" class="nav-logo">
-      <!-- Caduceus SVG inline -->
-      <svg class="nav-logo-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="30" cy="30" r="30" fill="#eaf4ff"/>
-        <!-- Simplified caduceus -->
-        <rect x="28" y="8" width="4" height="40" rx="2" fill="#1a6bb5"/>
-        <!-- Wings -->
-        <path d="M30 14 Q20 10 16 16 Q20 18 30 16" fill="#29a8a8"/>
-        <path d="M30 14 Q40 10 44 16 Q40 18 30 16" fill="#29a8a8"/>
-        <!-- Snakes simplified -->
-        <path d="M28 18 Q22 22 24 28 Q26 34 28 38" stroke="#29a8a8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <path d="M32 18 Q38 22 36 28 Q34 34 32 38" stroke="#29a8a8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <circle cx="30" cy="10" r="3" fill="#1a6bb5"/>
-      </svg>
-      <div class="nav-brand">
-        <span class="nav-brand-name">Dr. Kishan's Clinic</span>
-        <span class="nav-brand-sub">Family Physician · BTM Layout, Bengaluru</span>
-      </div>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#why">Why Us</a></li>
-      <li><a href="#timings">Hours</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#reviews">Reviews</a></li>
-      <li><a href="tel:+918971473952" class="nav-cta">📞 Call Now</a></li>
-    </ul>
-    <span class="nav-phone-mini">089714 73952</span>
-  </nav>
-</header>
-
-<!-- HERO -->
-<section class="hero" style="padding:0;">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-badge anim anim-d1">Trusted Since 9+ Years · BTM Layout</div>
-      <h1 class="anim anim-d2">Your Family Doctor,<br /><span>Always Nearby.</span></h1>
-      <p class="hero-subtitle anim anim-d2">Dr. Kishan J Kunte · MBBS, MD, DFM · Consultant Family Physician</p>
-      <p class="hero-kannada anim anim-d2">ಡಾ. ಕಿಶನ್ ಕ್ಲಿನಿಕ್ · BTM ಲೇಔಟ್, ಬೆಂಗಳೂರು</p>
-      <p class="hero-desc anim anim-d3">
-        A trusted neighborhood clinic providing family medicine, acute care, and day care services — with clear explanations, affordable consultations, and a doctor who listens.
-      </p>
-      <div class="hero-actions anim anim-d4">
-        <a href="tel:+918971473952" class="btn-primary">📞 &nbsp;Call 089714 73952</a>
-        <a href="https://maps.google.com/?q=Dr+Kishan+Clinic+BTM+Layout+Bengaluru" target="_blank" class="btn-secondary">📍 &nbsp;Get Directions</a>
-      </div>
-      <div class="hero-trust-row anim anim-d5">
-        <div class="trust-chip">
-          <span class="stars">★★★★★</span>
-          <span class="rating">4.9</span>
-          <span class="source">Google · 143 reviews</span>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <a href="#" class="nav-logo">
+        <!-- Caduceus SVG inline -->
+        <svg class="nav-logo-icon" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="30" r="30" fill="#eaf4ff" />
+          <!-- Simplified caduceus -->
+          <rect x="28" y="8" width="4" height="40" rx="2" fill="#1a6bb5" />
+          <!-- Wings -->
+          <path d="M30 14 Q20 10 16 16 Q20 18 30 16" fill="#29a8a8" />
+          <path d="M30 14 Q40 10 44 16 Q40 18 30 16" fill="#29a8a8" />
+          <!-- Snakes simplified -->
+          <path d="M28 18 Q22 22 24 28 Q26 34 28 38" stroke="#29a8a8" stroke-width="2.5" fill="none"
+            stroke-linecap="round" />
+          <path d="M32 18 Q38 22 36 28 Q34 34 32 38" stroke="#29a8a8" stroke-width="2.5" fill="none"
+            stroke-linecap="round" />
+          <circle cx="30" cy="10" r="3" fill="#1a6bb5" />
+        </svg>
+        <div class="nav-brand">
+          <span class="nav-brand-name">Dr. Kishan's Clinic</span>
+          <span class="nav-brand-sub">Family Physician · BTM Layout, Bengaluru</span>
         </div>
-        <div class="trust-chip">
-          <span class="stars">★★★★★</span>
-          <span class="rating">4.8</span>
-          <span class="source">Justdial · 138 ratings</span>
-        </div>
-      </div>
-    </div>
-    <div class="hero-visual anim anim-d3">
-      <div class="hero-img-card">
-        <img src="doctor.png" alt="Dr. Kishan's Clinic, BTM Layout, Bengaluru" />
-        <div class="hero-img-overlay">
-          <h3>Dr. Kishan's Clinic</h3>
-          <p>Tavarekere Main Road, near Gangotri Circle · BTM Layout 1st Stage</p>
-        </div>
-      </div>
-      <div class="hero-credential-pill">
-        <strong>KMC Reg: 120612</strong>
-        <span>Karnataka Medical Council</span>
-      </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#timings">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="tel:+918971473952" class="nav-cta">📞 Call Now</a></li>
+      </ul>
+      <!-- <span class="nav-phone-mini">089714 73952</span> -->
+    </nav>
+  </header>
 
-    </div>
-  </div>
-</section>
-
-<!-- CREDENTIALS BAR (auto-scroll ticker) -->
-<div class="cred-bar">
-  <div class="cred-track-wrapper" id="credTrack">
-    <!-- Set 1 -->
-    <div class="cred-item"><span class="cred-icon">🎓</span><div class="cred-text"><strong>MBBS, MD, DFM</strong><span>Qualified Physician</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🏥</span><div class="cred-text"><strong>9+ Years Experience</strong><span>Family Medicine</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🩺</span><div class="cred-text"><strong>Day Care Facility</strong><span>IV Fluids &amp; Observation</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🧪</span><div class="cred-text"><strong>Diabetes Management</strong><span>Certificate Holder (CDM)</span></div></div>
-    <div class="cred-item"><span class="cred-icon">📋</span><div class="cred-text"><strong>KMC Reg: 120612</strong><span>Verified Registration</span></div></div>
-    <div class="cred-item"><span class="cred-icon">💰</span><div class="cred-text"><strong>₹200–₹250</strong><span>Affordable Consultation</span></div></div>
-    <div class="cred-item"><span class="cred-icon">⭐</span><div class="cred-text"><strong>4.9★ Google Rating</strong><span>143 Patient Reviews</span></div></div>
-    <div class="cred-item"><span class="cred-icon">📍</span><div class="cred-text"><strong>BTM Layout, Bengaluru</strong><span>Tavarekere Main Road</span></div></div>
-    <!-- Set 2 (duplicate for seamless loop) -->
-    <div class="cred-item"><span class="cred-icon">🎓</span><div class="cred-text"><strong>MBBS, MD, DFM</strong><span>Qualified Physician</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🏥</span><div class="cred-text"><strong>9+ Years Experience</strong><span>Family Medicine</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🩺</span><div class="cred-text"><strong>Day Care Facility</strong><span>IV Fluids &amp; Observation</span></div></div>
-    <div class="cred-item"><span class="cred-icon">🧪</span><div class="cred-text"><strong>Diabetes Management</strong><span>Certificate Holder (CDM)</span></div></div>
-    <div class="cred-item"><span class="cred-icon">📋</span><div class="cred-text"><strong>KMC Reg: 120612</strong><span>Verified Registration</span></div></div>
-    <div class="cred-item"><span class="cred-icon">💰</span><div class="cred-text"><strong>₹200–₹250</strong><span>Affordable Consultation</span></div></div>
-    <div class="cred-item"><span class="cred-icon">⭐</span><div class="cred-text"><strong>4.9★ Google Rating</strong><span>143 Patient Reviews</span></div></div>
-    <div class="cred-item"><span class="cred-icon">📍</span><div class="cred-text"><strong>BTM Layout, Bengaluru</strong><span>Tavarekere Main Road</span></div></div>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section class="about" id="about">
-  <div class="section-inner about-grid">
-    <div class="about-imgs">
-      <div class="about-img-main">
-        <img src="interior1.png" alt="Dr. Kishan's Clinic consultation area" />
-      </div>
-      <div class="about-img-sub">
-        <img src="interior2.png" alt="Clinic interior corridor" />
-      </div>
-      <div class="about-img-sub">
-        <img src="interior 3.png" alt="Clinic examination room" />
-      </div>
-    </div>
-    <div class="about-content">
-      <span class="section-label-pill">About the Doctor</span>
-      <h2 class="about-tagline">An experienced physician who <em>explains, not just prescribes.</em></h2>
-      <p class="about-body">
-        Dr. Kishan J Kunte is a Consultant Family Physician with over 9 years of practice in BTM Layout. Holding an MBBS, MD, and a Diploma in Family Medicine (DFM), he brings the depth of a specialist with the warmth of a neighborhood doctor.
-      </p>
-      <p class="about-body">
-        Patients consistently highlight his ability to explain conditions clearly, listen patiently, and provide effective, cost-conscious care — making him a first choice for families across BTM Layout and surrounding areas.
-      </p>
-      <div class="about-highlights">
-        <div class="highlight-item"><div class="icon">✓</div><span>Clear explanations every visit</span></div>
-        <div class="highlight-item"><div class="icon">✓</div><span>Affordable, transparent pricing</span></div>
-        <div class="highlight-item"><div class="icon">✓</div><span>IV fluids & day care available</span></div>
-        <div class="highlight-item"><div class="icon">✓</div><span>Walk-in patients welcome</span></div>
-        <div class="highlight-item"><div class="icon">✓</div><span>Diabetes management specialist</span></div>
-        <div class="highlight-item"><div class="icon">✓</div><span>KMC registered physician</span></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services" id="services">
-  <div class="section-inner">
-    <div class="services-header-row">
+  <!-- HERO -->
+  <section class="hero" style="padding:0;">
+    <div class="hero-inner">
       <div>
-        <span class="section-label-pill">Our Services</span>
-        <h2 class="services-main-title">Comprehensive Family<br/>Medical Care</h2>
-        <p class="services-main-desc">Organised care across general medicine, infections, chronic conditions, and day care — all under one roof.</p>
+        <div class="hero-badge anim anim-d1">Trusted Since 9+ Years · BTM Layout</div>
+        <h1 class="anim anim-d2">Your Family Doctor,<br /><span>Always Nearby.</span></h1>
+        <p class="hero-subtitle anim anim-d2">Dr. Kishan J Kunte · MBBS, MD, DFM · Consultant Family Physician</p>
+        <p class="hero-kannada anim anim-d2">ಡಾ. ಕಿಶನ್ ಕ್ಲಿನಿಕ್ · BTM ಲೇಔಟ್, ಬೆಂಗಳೂರು</p>
+        <p class="hero-desc anim anim-d3">
+          A trusted neighborhood clinic providing family medicine, acute care, and day care services — with clear
+          explanations, affordable consultations, and a doctor who listens.
+        </p>
+        <div class="hero-actions anim anim-d4">
+          <a href="tel:+918971473952" class="btn-primary">📞 &nbsp;Call 089714 73952</a>
+          <a href="https://maps.google.com/?q=Dr+Kishan+Clinic+BTM+Layout+Bengaluru" target="_blank"
+            class="btn-secondary">📍 &nbsp;Get Directions</a>
+        </div>
+        <div class="hero-trust-row anim anim-d5">
+          <div class="trust-chip">
+            <span class="stars">★★★★★</span>
+            <span class="rating">4.9</span>
+            <span class="source">Google · 143 reviews</span>
+          </div>
+          <div class="trust-chip">
+            <span class="stars">★★★★★</span>
+            <span class="rating">4.8</span>
+            <span class="source">Justdial · 138 ratings</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual anim anim-d3">
+        <div class="hero-img-card">
+          <img src="doctor.png" alt="Dr. Kishan's Clinic, BTM Layout, Bengaluru" />
+          <div class="hero-img-overlay">
+            <h3>Dr. Kishan's Clinic</h3>
+            <p>Tavarekere Main Road, near Gangotri Circle · BTM Layout 1st Stage</p>
+          </div>
+        </div>
+        <div class="hero-credential-pill">
+          <strong>KMC Reg: 120612</strong>
+          <span>Karnataka Medical Council</span>
+        </div>
+
       </div>
     </div>
-    <div class="services-grid-new">
+  </section>
 
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-green"><span>🤒</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">General & Family Medicine</div>
-          <h3 class="svc-title">Family Physician Services</h3>
-          <ul class="svc-list">
-            <li>Fever &amp; viral infections</li>
-            <li>General illness consultation</li>
-            <li>Family health management</li>
-            <li>Preventive care &amp; check-ups</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+  <!-- CREDENTIALS BAR (auto-scroll ticker) -->
+  <div class="cred-bar">
+    <div class="cred-track-wrapper" id="credTrack">
+      <!-- Set 1 -->
+      <div class="cred-item"><span class="cred-icon">🎓</span>
+        <div class="cred-text"><strong>MBBS, MD, DFM</strong><span>Qualified Physician</span></div>
       </div>
-
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-orange"><span>🦠</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">Infection &amp; ENT Care</div>
-          <h3 class="svc-title">Infection &amp; Throat Care</h3>
-          <ul class="svc-list">
-            <li>Tonsillitis treatment</li>
-            <li>Cold, cough &amp; throat infections</li>
-            <li>COVID-19 symptom management</li>
-            <li>Respiratory infections</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+      <div class="cred-item"><span class="cred-icon">🏥</span>
+        <div class="cred-text"><strong>9+ Years Experience</strong><span>Family Medicine</span></div>
       </div>
-
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-purple"><span>💊</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">Digestive &amp; Acute Care</div>
-          <h3 class="svc-title">Stomach &amp; Acute Relief</h3>
-          <ul class="svc-list">
-            <li>Stomach pain &amp; cramps</li>
-            <li>Stomach upset &amp; diarrhoea</li>
-            <li>Injection-based quick relief</li>
-            <li>Acute illness management</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+      <div class="cred-item"><span class="cred-icon">🩺</span>
+        <div class="cred-text"><strong>Day Care Facility</strong><span>IV Fluids &amp; Observation</span></div>
       </div>
-
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-blue"><span>🩸</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">Chronic Condition Management</div>
-          <h3 class="svc-title">Diabetes Management</h3>
-          <ul class="svc-list">
-            <li>Blood sugar monitoring guidance</li>
-            <li>Medication review &amp; titration</li>
-            <li>Certificate in Diabetes Management</li>
-            <li>Ongoing chronic care plans</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+      <div class="cred-item"><span class="cred-icon">🧪</span>
+        <div class="cred-text"><strong>Diabetes Management</strong><span>Certificate Holder (CDM)</span></div>
       </div>
-
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-teal"><span>🌿</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">Skin &amp; Allergy Care</div>
-          <h3 class="svc-title">Skin &amp; Allergy Treatment</h3>
-          <ul class="svc-list">
-            <li>Skin allergy diagnosis</li>
-            <li>Rashes &amp; hypersensitivity</li>
-            <li>Allergy-related conditions</li>
-            <li>Referral when required</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+      <div class="cred-item"><span class="cred-icon">📋</span>
+        <div class="cred-text"><strong>KMC Reg: 120612</strong><span>Verified Registration</span></div>
       </div>
-
-      <div class="svc-card">
-        <div class="svc-icon-wrap svc-cyan"><span>🛏️</span></div>
-        <div class="svc-body">
-          <div class="svc-cat">Day Care &amp; Observation</div>
-          <h3 class="svc-title">Day Care Facility</h3>
-          <ul class="svc-list">
-            <li>IV fluids administration</li>
-            <li>Short-term observation</li>
-            <li>Acute monitoring &amp; care</li>
-            <li>Recovery support</li>
-          </ul>
-        </div>
-        <a href="#contact" class="svc-enquire">Enquire Now →</a>
+      <div class="cred-item"><span class="cred-icon">💰</span>
+        <div class="cred-text"><strong>₹200–₹250</strong><span>Affordable Consultation</span></div>
       </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- WHY DR. KISHAN'S CLINIC -->
-<section class="why-section" id="why">
-  <div class="section-inner">
-    <div class="why-header">
-      <span class="section-label-pill">Why Dr. Kishan's Clinic</span>
-      <h2 class="why-title">Built on Trust.<br/>Driven by Care.</h2>
-    </div>
-    <div class="why-grid">
-
-      <div class="why-card">
-        <div class="why-num">01</div>
-        <div class="why-icon-wrap">⭐</div>
-        <h3 class="why-card-title">4.9 Patient Rating</h3>
-        <p class="why-card-desc">Consistently high-rated by patients across Google and Justdial with 280+ reviews.</p>
+      <div class="cred-item"><span class="cred-icon">⭐</span>
+        <div class="cred-text"><strong>4.9★ Google Rating</strong><span>143 Patient Reviews</span></div>
       </div>
-
-      <div class="why-card">
-        <div class="why-num">02</div>
-        <div class="why-icon-wrap">🎓</div>
-        <h3 class="why-card-title">Qualified & Experienced</h3>
-        <p class="why-card-desc">MBBS, MD, DFM with 9+ years of family medicine practice in BTM Layout.</p>
+      <div class="cred-item"><span class="cred-icon">📍</span>
+        <div class="cred-text"><strong>BTM Layout, Bengaluru</strong><span>Tavarekere Main Road</span></div>
       </div>
-
-      <div class="why-card">
-        <div class="why-num">03</div>
-        <div class="why-icon-wrap">🛏️</div>
-        <h3 class="why-card-title">Day Care Facility</h3>
-        <p class="why-card-desc">IV fluids, injections &amp; short-term observation — without hospital admission.</p>
+      <!-- Set 2 (duplicate for seamless loop) -->
+      <div class="cred-item"><span class="cred-icon">🎓</span>
+        <div class="cred-text"><strong>MBBS, MD, DFM</strong><span>Qualified Physician</span></div>
       </div>
-
-      <div class="why-card">
-        <div class="why-num">04</div>
-        <div class="why-icon-wrap">🕐</div>
-        <h3 class="why-card-title">Consistent Hours</h3>
-        <p class="why-card-desc">Mon–Sat: 9 AM–4 PM &amp; 5–9 PM. Sunday: 11 AM–1 PM. Walk-ins always welcome.</p>
+      <div class="cred-item"><span class="cred-icon">🏥</span>
+        <div class="cred-text"><strong>9+ Years Experience</strong><span>Family Medicine</span></div>
       </div>
-
-      <div class="why-card">
-        <div class="why-num">05</div>
-        <div class="why-icon-wrap">📍</div>
-        <h3 class="why-card-title">Accessible Location</h3>
-        <p class="why-card-desc">Conveniently located on Tavarekere Main Road, near Gangotri Circle, BTM Layout 1st Stage.</p>
+      <div class="cred-item"><span class="cred-icon">🩺</span>
+        <div class="cred-text"><strong>Day Care Facility</strong><span>IV Fluids &amp; Observation</span></div>
       </div>
-
-      <div class="why-card">
-        <div class="why-num">06</div>
-        <div class="why-icon-wrap">💬</div>
-        <h3 class="why-card-title">Clear Communication</h3>
-        <p class="why-card-desc">Every patient receives a clear explanation of their diagnosis and treatment plan.</p>
+      <div class="cred-item"><span class="cred-icon">🧪</span>
+        <div class="cred-text"><strong>Diabetes Management</strong><span>Certificate Holder (CDM)</span></div>
       </div>
-
+      <div class="cred-item"><span class="cred-icon">📋</span>
+        <div class="cred-text"><strong>KMC Reg: 120612</strong><span>Verified Registration</span></div>
+      </div>
+      <div class="cred-item"><span class="cred-icon">💰</span>
+        <div class="cred-text"><strong>₹200–₹250</strong><span>Affordable Consultation</span></div>
+      </div>
+      <div class="cred-item"><span class="cred-icon">⭐</span>
+        <div class="cred-text"><strong>4.9★ Google Rating</strong><span>143 Patient Reviews</span></div>
+      </div>
+      <div class="cred-item"><span class="cred-icon">📍</span>
+        <div class="cred-text"><strong>BTM Layout, Bengaluru</strong><span>Tavarekere Main Road</span></div>
+      </div>
     </div>
   </div>
-</section>
 
-<!-- HOURS & LOCATION -->
-<section class="timings" id="timings">
-  <div class="section-inner">
-    <div class="hours-location-grid">
-      <!-- LEFT: Hours -->
-      <div class="hours-col">
-        <span class="section-label-pill">Visit Us</span>
-        <h2 class="hours-title">Hours &amp; Location</h2>
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-imgs">
+        <div class="about-img-main">
+          <img src="interior1.png" alt="Dr. Kishan's Clinic consultation area" />
+        </div>
+        <div class="about-img-sub">
+          <img src="interior2.png" alt="Clinic interior corridor" />
+        </div>
+        <div class="about-img-sub">
+          <img src="interior 3.png" alt="Clinic examination room" />
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-label-pill">About the Doctor</span>
+        <h2 class="about-tagline">An experienced physician who <em>explains, not just prescribes.</em></h2>
+        <p class="about-body">
+          Dr. Kishan J Kunte is a Consultant Family Physician with over 9 years of practice in BTM Layout. Holding an
+          MBBS, MD, and a Diploma in Family Medicine (DFM), he brings the depth of a specialist with the warmth of a
+          neighborhood doctor.
+        </p>
+        <p class="about-body">
+          Patients consistently highlight his ability to explain conditions clearly, listen patiently, and provide
+          effective, cost-conscious care — making him a first choice for families across BTM Layout and surrounding
+          areas.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>Clear explanations every visit</span>
+          </div>
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>Affordable, transparent pricing</span>
+          </div>
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>IV fluids & day care available</span>
+          </div>
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>Walk-in patients welcome</span>
+          </div>
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>Diabetes management specialist</span>
+          </div>
+          <div class="highlight-item">
+            <div class="icon">✓</div><span>KMC registered physician</span>
+          </div>
+        </div>
 
-        <div class="hours-block">
-          <div class="hours-day-label">Monday – Saturday</div>
-          <div class="hours-slots">
-            <div class="hours-slot morning">
-              <span class="slot-tag">MORNING</span>
-              <span class="slot-time">11:30 AM – 12:30 PM</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-inner">
+      <div class="services-header-row">
+        <div>
+          <span class="section-label-pill">Our Services</span>
+          <h2 class="services-main-title">Comprehensive Family<br />Medical Care</h2>
+          <p class="services-main-desc">Organised care across general medicine, infections, chronic conditions, and day
+            care — all under one roof.</p>
+        </div>
+      </div>
+      <div class="services-grid-new">
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-green"><span>🤒</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">General & Family Medicine</div>
+            <h3 class="svc-title">Family Physician Services</h3>
+            <ul class="svc-list">
+              <li>Fever &amp; viral infections</li>
+              <li>General illness consultation</li>
+              <li>Family health management</li>
+              <li>Preventive care &amp; check-ups</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-orange"><span>🦠</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">Infection &amp; ENT Care</div>
+            <h3 class="svc-title">Infection &amp; Throat Care</h3>
+            <ul class="svc-list">
+              <li>Tonsillitis treatment</li>
+              <li>Cold, cough &amp; throat infections</li>
+              <li>COVID-19 symptom management</li>
+              <li>Respiratory infections</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-purple"><span>💊</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">Digestive &amp; Acute Care</div>
+            <h3 class="svc-title">Stomach &amp; Acute Relief</h3>
+            <ul class="svc-list">
+              <li>Stomach pain &amp; cramps</li>
+              <li>Stomach upset &amp; diarrhoea</li>
+              <li>Injection-based quick relief</li>
+              <li>Acute illness management</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-blue"><span>🩸</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">Chronic Condition Management</div>
+            <h3 class="svc-title">Diabetes Management</h3>
+            <ul class="svc-list">
+              <li>Blood sugar monitoring guidance</li>
+              <li>Medication review &amp; titration</li>
+              <li>Certificate in Diabetes Management</li>
+              <li>Ongoing chronic care plans</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-teal"><span>🌿</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">Skin &amp; Allergy Care</div>
+            <h3 class="svc-title">Skin &amp; Allergy Treatment</h3>
+            <ul class="svc-list">
+              <li>Skin allergy diagnosis</li>
+              <li>Rashes &amp; hypersensitivity</li>
+              <li>Allergy-related conditions</li>
+              <li>Referral when required</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+        <div class="svc-card">
+          <div class="svc-icon-wrap svc-cyan"><span>🛏️</span></div>
+          <div class="svc-body">
+            <div class="svc-cat">Day Care &amp; Observation</div>
+            <h3 class="svc-title">Day Care Facility</h3>
+            <ul class="svc-list">
+              <li>IV fluids administration</li>
+              <li>Short-term observation</li>
+              <li>Acute monitoring &amp; care</li>
+              <li>Recovery support</li>
+            </ul>
+          </div>
+          <a href="#contact" class="svc-enquire">Enquire Now →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY DR. KISHAN'S CLINIC -->
+  <section class="why-section" id="why">
+    <div class="section-inner">
+      <div class="why-header">
+        <span class="section-label-pill">Why Dr. Kishan's Clinic</span>
+        <h2 class="why-title">Built on Trust.<br />Driven by Care.</h2>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <div class="why-icon-wrap">⭐</div>
+          <h3 class="why-card-title">4.9 Patient Rating</h3>
+          <p class="why-card-desc">Consistently high-rated by patients across Google and Justdial with 280+ reviews.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <div class="why-icon-wrap">🎓</div>
+          <h3 class="why-card-title">Qualified & Experienced</h3>
+          <p class="why-card-desc">MBBS, MD, DFM with 9+ years of family medicine practice in BTM Layout.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <div class="why-icon-wrap">🛏️</div>
+          <h3 class="why-card-title">Day Care Facility</h3>
+          <p class="why-card-desc">IV fluids, injections &amp; short-term observation — without hospital admission.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <div class="why-icon-wrap">🕐</div>
+          <h3 class="why-card-title">Consistent Hours</h3>
+          <p class="why-card-desc">Mon–Sat: 9 AM–4 PM &amp; 5–9 PM. Sunday: 11 AM–1 PM. Walk-ins always welcome.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-num">05</div>
+          <div class="why-icon-wrap">📍</div>
+          <h3 class="why-card-title">Accessible Location</h3>
+          <p class="why-card-desc">Conveniently located on Tavarekere Main Road, near Gangotri Circle, BTM Layout 1st
+            Stage.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-num">06</div>
+          <div class="why-icon-wrap">💬</div>
+          <h3 class="why-card-title">Clear Communication</h3>
+          <p class="why-card-desc">Every patient receives a clear explanation of their diagnosis and treatment plan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS & LOCATION -->
+  <section class="timings" id="timings">
+    <div class="section-inner">
+      <div class="hours-location-grid">
+        <!-- LEFT: Hours -->
+        <div class="hours-col">
+          <span class="section-label-pill">Visit Us</span>
+          <h2 class="hours-title">Hours &amp; Location</h2>
+
+          <div class="hours-block">
+            <div class="hours-day-label">Monday – Saturday</div>
+            <div class="hours-slots">
+              <div class="hours-slot morning">
+                <span class="slot-tag">MORNING</span>
+                <span class="slot-time">11:30 AM – 12:30 PM</span>
+              </div>
+              <div class="hours-slot evening">
+                <span class="slot-tag">EVENING</span>
+                <span class="slot-time">6:30 PM – 9:00 PM</span>
+              </div>
             </div>
-            <div class="hours-slot evening">
-              <span class="slot-tag">EVENING</span>
-              <span class="slot-time">6:30 PM – 9:00 PM</span>
+          </div>
+
+          <div class="hours-divider"></div>
+
+          <div class="hours-block">
+            <div class="hours-day-label">Sunday</div>
+            <div class="hours-slots">
+              <div class="hours-slot morning">
+                <span class="slot-tag">MORNING</span>
+                <span class="slot-time">11:00 AM – 1:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hours-divider"></div>
+
+          <div class="hours-fee-row">
+            <span class="hours-fee-label">Consultation Fee</span>
+            <span class="hours-fee-amount">₹200 – ₹250</span>
+          </div>
+
+          <div class="hours-address-card">
+            <span class="hac-icon">📍</span>
+            <div>
+              <div class="hac-name">Dr. Kishan's Clinic</div>
+              <div class="hac-addr">No.5, Tavarekere Main Road, Near Gangotri Circle,<br />BTM Layout 1st Stage,
+                Bengaluru – 560029</div>
             </div>
           </div>
         </div>
 
-        <div class="hours-divider"></div>
+        <!-- RIGHT: Map -->
+        <div class="map-col">
+          <div class="map-open-btn-wrap">
+            <a href="https://maps.google.com/?q=Dr+Kishan+Clinic+Tavarekere+Main+Road+BTM+Layout+Bengaluru"
+              target="_blank" class="map-open-btn">Open in Maps ↗</a>
+          </div>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.6!2d77.6!3d12.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15b5e0000001%3A0x1!2sDr+Kishan+Clinic+BTM+Layout+Bengaluru!5e0!3m2!1sen!2sin!4v1"
+            class="map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Dr. Kishan's Clinic location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="hours-block">
-          <div class="hours-day-label">Sunday</div>
-          <div class="hours-slots">
-            <div class="hours-slot morning">
-              <span class="slot-tag">MORNING</span>
-              <span class="slot-time">11:00 AM – 1:00 PM</span>
-            </div>
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-bg">
+      <div class="contact-content">
+        <div class="contact-left">
+          <h2 class="contact-heading">Ready to Book<br />Your Consultation?</h2>
+          <p class="contact-sub">Reach out directly via phone or WhatsApp. Walk-ins are always welcome during clinic
+            hours.</p>
+          <div class="contact-note">
+            For service details, IV drip availability, and day care queries — please contact us directly.
           </div>
         </div>
-
-        <div class="hours-divider"></div>
-
-        <div class="hours-fee-row">
-          <span class="hours-fee-label">Consultation Fee</span>
-          <span class="hours-fee-amount">₹200 – ₹250</span>
+        <div class="contact-right">
+          <a href="tel:+918971473952" class="contact-btn-call">
+            <span>📞</span> Call Now
+          </a>
+          <a href="https://wa.me/918971473952" target="_blank" class="contact-btn-whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            WhatsApp Us
+          </a>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="hours-address-card">
-          <span class="hac-icon">📍</span>
-          <div>
-            <div class="hac-name">Dr. Kishan's Clinic</div>
-            <div class="hac-addr">No.5, Tavarekere Main Road, Near Gangotri Circle,<br/>BTM Layout 1st Stage, Bengaluru – 560029</div>
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label-pill">Patient Feedback</span>
+        <h2 class="section-title">What Patients Say</h2>
+        <p class="section-desc">Rated 4.9★ on Google and 4.8★ on Justdial by hundreds of satisfied patients.</p>
+      </div>
+      <div class="reviews-summary">
+        <div class="rating-box">
+          <div class="rating-big">4.9</div>
+          <div class="rating-details">
+            <div class="platform">GOOGLE REVIEWS</div>
+            <div class="stars">★★★★★</div>
+            <div class="count">Based on 143 reviews</div>
+          </div>
+        </div>
+        <div class="rating-box">
+          <div class="rating-big">4.8</div>
+          <div class="rating-details">
+            <div class="platform">JUSTDIAL RATINGS</div>
+            <div class="stars">★★★★★</div>
+            <div class="count">Based on 138 ratings</div>
           </div>
         </div>
       </div>
-
-      <!-- RIGHT: Map -->
-      <div class="map-col">
-        <div class="map-open-btn-wrap">
-          <a href="https://maps.google.com/?q=Dr+Kishan+Clinic+Tavarekere+Main+Road+BTM+Layout+Bengaluru" target="_blank" class="map-open-btn">Open in Maps ↗</a>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Dr. Kishan explains everything clearly — what is wrong, why, and how the medication
+            will help. I've never felt rushed. My whole family comes here."</p>
+          <div class="review-author">Priya S. <span class="review-source">· Google Review</span></div>
         </div>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.6!2d77.6!3d12.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15b5e0000001%3A0x1!2sDr+Kishan+Clinic+BTM+Layout+Bengaluru!5e0!3m2!1sen!2sin!4v1"
-          class="map-iframe"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Dr. Kishan's Clinic location map">
-        </iframe>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact-section" id="contact">
-  <div class="contact-bg">
-    <div class="contact-content">
-      <div class="contact-left">
-        <h2 class="contact-heading">Ready to Book<br/>Your Consultation?</h2>
-        <p class="contact-sub">Reach out directly via phone or WhatsApp. Walk-ins are always welcome during clinic hours.</p>
-        <div class="contact-note">
-          For service details, IV drip availability, and day care queries — please contact us directly.
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Very affordable consultation. I needed IV fluids and they handled it right at the
+            clinic — no need for hospital admission. Great doctor and staff."</p>
+          <div class="review-author">Ravi K. <span class="review-source">· Google Review</span></div>
         </div>
-      </div>
-      <div class="contact-right">
-        <a href="tel:+918971473952" class="contact-btn-call">
-          <span>📞</span> Call Now
-        </a>
-        <a href="https://wa.me/918971473952" target="_blank" class="contact-btn-whatsapp">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WhatsApp Us
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="reviews" id="reviews">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-label-pill">Patient Feedback</span>
-      <h2 class="section-title">What Patients Say</h2>
-      <p class="section-desc">Rated 4.9★ on Google and 4.8★ on Justdial by hundreds of satisfied patients.</p>
-    </div>
-    <div class="reviews-summary">
-      <div class="rating-box">
-        <div class="rating-big">4.9</div>
-        <div class="rating-details">
-          <div class="platform">GOOGLE REVIEWS</div>
-          <div class="stars">★★★★★</div>
-          <div class="count">Based on 143 reviews</div>
-        </div>
-      </div>
-      <div class="rating-box">
-        <div class="rating-big">4.8</div>
-        <div class="rating-details">
-          <div class="platform">JUSTDIAL RATINGS</div>
-          <div class="stars">★★★★★</div>
-          <div class="count">Based on 138 ratings</div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"One of the rare doctors who genuinely listens. I came for a second opinion and he
+            walked me through every detail. Highly recommended for families."</p>
+          <div class="review-author">Meena T. <span class="review-source">· Justdial</span></div>
         </div>
       </div>
     </div>
-    <div class="reviews-grid">
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-text">"Dr. Kishan explains everything clearly — what is wrong, why, and how the medication will help. I've never felt rushed. My whole family comes here."</p>
-        <div class="review-author">Priya S. <span class="review-source">· Google Review</span></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Dr. Kishan's Clinic</h3>
+          <p>A trusted family physician clinic in BTM Layout, Bengaluru — offering general medicine, day care, diabetes
+            management, and more with care and clarity.</p>
+          <span class="footer-kmc">KMC Registration: 120612</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Dr. Kishan</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#timings">Timings & Contact</a></li>
+            <li><a href="#reviews">Patient Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+918971473952">📞 089714 73952</a></li>
+            <li><a href="https://maps.google.com/?q=Dr+Kishan+Clinic+BTM+Bengaluru" target="_blank">📍 BTM Layout 1st
+                Stage</a></li>
+            <li style="color:rgba(255,255,255,0.4); font-size:0.78rem;">Mon–Sat: 11:30 AM–12:30 PM, 6:30–9 PM</li>
+            <li style="color:rgba(255,255,255,0.4); font-size:0.78rem;">Sunday: 11 AM–1 PM</li>
+
+          </ul>
+        </div>
       </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-text">"Very affordable consultation. I needed IV fluids and they handled it right at the clinic — no need for hospital admission. Great doctor and staff."</p>
-        <div class="review-author">Ravi K. <span class="review-source">· Google Review</span></div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <p class="review-text">"One of the rare doctors who genuinely listens. I came for a second opinion and he walked me through every detail. Highly recommended for families."</p>
-        <div class="review-author">Meena T. <span class="review-source">· Justdial</span></div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <span>© 2025 Dr. Kishan's Clinic · All rights reserved. <br> Built by SEETHARAM KONDURU</span>
+        <span>Dr. Kishan J Kunte · MBBS, MD, DFM · Bengaluru</span>
       </div>
     </div>
+  </footer>
+
+  <!-- STICKY CALL (mobile) -->
+  <div class="sticky-call">
+    <a href="tel:+918971473952">📞 &nbsp;Call Now · 089714 73952</a>
   </div>
-</section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <h3>Dr. Kishan's Clinic</h3>
-        <p>A trusted family physician clinic in BTM Layout, Bengaluru — offering general medicine, day care, diabetes management, and more with care and clarity.</p>
-        <span class="footer-kmc">KMC Registration: 120612</span>
-      </div>
-      <div class="footer-col">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="#about">About Dr. Kishan</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#timings">Timings & Contact</a></li>
-          <li><a href="#reviews">Patient Reviews</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:+918971473952">📞 089714 73952</a></li>
-          <li><a href="https://maps.google.com/?q=Dr+Kishan+Clinic+BTM+Bengaluru" target="_blank">📍 BTM Layout 1st Stage</a></li>
-          <li style="color:rgba(255,255,255,0.4); font-size:0.78rem;">Mon–Sat: 11:30 AM–12:30 PM, 6:30–9 PM</li>
-          <li style="color:rgba(255,255,255,0.4); font-size:0.78rem;">Sunday: 11 AM–1 PM</li>
+  <script>
+    // ── Staggered reveal observer ──
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-        </ul>
-      </div>
-    </div>
-    <hr class="footer-divider" />
-    <div class="footer-bottom">
-      <span>© 2025 Dr. Kishan's Clinic · All rights reserved.</span>
-      <span>Dr. Kishan J Kunte · MBBS, MD, DFM · Bengaluru</span>
-    </div>
-  </div>
-</footer>
-
-<!-- STICKY CALL (mobile) -->
-<div class="sticky-call">
-  <a href="tel:+918971473952">📞 &nbsp;Call Now · 089714 73952</a>
-</div>
-
-<script>
-  // ── Staggered reveal observer ──
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        revealObserver.unobserve(entry.target);
-      }
+    // Cards with staggered delay
+    document.querySelectorAll('.svc-card, .why-card').forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = (i % 3) * 0.1 + 's';
+      revealObserver.observe(el);
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
 
-  // Cards with staggered delay
-  document.querySelectorAll('.svc-card, .why-card').forEach((el, i) => {
-    el.classList.add('reveal');
-    el.style.transitionDelay = (i % 3) * 0.1 + 's';
-    revealObserver.observe(el);
-  });
-
-  document.querySelectorAll('.review-card').forEach((el, i) => {
-    el.classList.add('reveal');
-    el.style.transitionDelay = i * 0.12 + 's';
-    revealObserver.observe(el);
-  });
-
-  document.querySelectorAll('.rating-box').forEach((el, i) => {
-    el.classList.add('reveal-scale');
-    el.style.transitionDelay = i * 0.15 + 's';
-    revealObserver.observe(el);
-  });
-
-  document.querySelectorAll('.timing-card').forEach((el, i) => {
-    el.classList.add('reveal');
-    el.style.transitionDelay = i * 0.1 + 's';
-    revealObserver.observe(el);
-  });
-
-  // Section headers fade up
-  document.querySelectorAll('.section-header, .services-header-row, .why-header, .hours-col, .contact-left').forEach(el => {
-    el.classList.add('reveal');
-    revealObserver.observe(el);
-  });
-
-  // About columns slide in from sides
-  document.querySelectorAll('.about-content').forEach(el => {
-    el.classList.add('reveal-left');
-    revealObserver.observe(el);
-  });
-  document.querySelectorAll('.about-doctor-col').forEach(el => {
-    el.classList.add('reveal-right');
-    revealObserver.observe(el);
-  });
-
-  // Map slides in from right
-  document.querySelectorAll('.map-col').forEach(el => {
-    el.classList.add('reveal-right');
-    revealObserver.observe(el);
-  });
-
-  // Contact right slides in
-  document.querySelectorAll('.contact-right').forEach(el => {
-    el.classList.add('reveal-right');
-    revealObserver.observe(el);
-  });
-
-  // Cred bar items
-  document.querySelectorAll('.hours-address-card, .hours-fee-row').forEach((el, i) => {
-    el.classList.add('reveal');
-    el.style.transitionDelay = i * 0.1 + 's';
-    revealObserver.observe(el);
-  });
-
-  // ── Active nav highlight on scroll ──
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(s => {
-      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    document.querySelectorAll('.review-card').forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = i * 0.12 + 's';
+      revealObserver.observe(el);
     });
-    navLinks.forEach(link => {
-      const isActive = link.getAttribute('href') === '#' + current;
-      link.classList.toggle('nav-active', isActive);
-    });
-  }, { passive: true });
 
-  // ── Ripple effect on primary buttons ──
-  document.querySelectorAll('.btn-primary, .contact-btn-call, .contact-btn-whatsapp').forEach(btn => {
-    btn.addEventListener('click', function(e) {
-      const ripple = document.createElement('span');
-      ripple.style.cssText = `
+    document.querySelectorAll('.rating-box').forEach((el, i) => {
+      el.classList.add('reveal-scale');
+      el.style.transitionDelay = i * 0.15 + 's';
+      revealObserver.observe(el);
+    });
+
+    document.querySelectorAll('.timing-card').forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = i * 0.1 + 's';
+      revealObserver.observe(el);
+    });
+
+    // Section headers fade up
+    document.querySelectorAll('.section-header, .services-header-row, .why-header, .hours-col, .contact-left').forEach(el => {
+      el.classList.add('reveal');
+      revealObserver.observe(el);
+    });
+
+    // About columns slide in from sides
+    document.querySelectorAll('.about-content').forEach(el => {
+      el.classList.add('reveal-left');
+      revealObserver.observe(el);
+    });
+    document.querySelectorAll('.about-doctor-col').forEach(el => {
+      el.classList.add('reveal-right');
+      revealObserver.observe(el);
+    });
+
+    // Map slides in from right
+    document.querySelectorAll('.map-col').forEach(el => {
+      el.classList.add('reveal-right');
+      revealObserver.observe(el);
+    });
+
+    // Contact right slides in
+    document.querySelectorAll('.contact-right').forEach(el => {
+      el.classList.add('reveal-right');
+      revealObserver.observe(el);
+    });
+
+    // Cred bar items
+    document.querySelectorAll('.hours-address-card, .hours-fee-row').forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = i * 0.1 + 's';
+      revealObserver.observe(el);
+    });
+
+    // ── Active nav highlight on scroll ──
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 120) current = s.id;
+      });
+      navLinks.forEach(link => {
+        const isActive = link.getAttribute('href') === '#' + current;
+        link.classList.toggle('nav-active', isActive);
+      });
+    }, { passive: true });
+
+    // ── Ripple effect on primary buttons ──
+    document.querySelectorAll('.btn-primary, .contact-btn-call, .contact-btn-whatsapp').forEach(btn => {
+      btn.addEventListener('click', function (e) {
+        const ripple = document.createElement('span');
+        ripple.style.cssText = `
         position:absolute; border-radius:50%; background:rgba(255,255,255,0.3);
         width:10px; height:10px; pointer-events:none;
         left:${e.offsetX - 5}px; top:${e.offsetY - 5}px;
         animation: rippleAnim 0.6s ease-out forwards;
       `;
-      this.style.position = 'relative';
-      this.style.overflow = 'hidden';
-      this.appendChild(ripple);
-      setTimeout(() => ripple.remove(), 600);
+        this.style.position = 'relative';
+        this.style.overflow = 'hidden';
+        this.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 600);
+      });
     });
-  });
 
-  // ── Smooth counter animation for rating numbers ──
-  function animateCounter(el, target, duration) {
-    let start = 0;
-    const step = (timestamp) => {
-      if (!start) start = timestamp;
-      const progress = Math.min((timestamp - start) / duration, 1);
-      const ease = 1 - Math.pow(1 - progress, 3);
-      el.textContent = (ease * target).toFixed(1);
-      if (progress < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
+    // ── Smooth counter animation for rating numbers ──
+    function animateCounter(el, target, duration) {
+      let start = 0;
+      const step = (timestamp) => {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - progress, 3);
+        el.textContent = (ease * target).toFixed(1);
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
 
-  const counterObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const el = entry.target;
-        const val = parseFloat(el.textContent);
-        if (!isNaN(val)) animateCounter(el, val, 1200);
-        counterObserver.unobserve(el);
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const val = parseFloat(el.textContent);
+          if (!isNaN(val)) animateCounter(el, val, 1200);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.rating-big').forEach(el => counterObserver.observe(el));
+
+    // ── Scroll progress bar ──
+    const progressBar = document.getElementById('scroll-progress-bar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    }, { passive: true });
+
+    // MOBILE MENU TOGGLE
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinksMenu = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinksMenu.classList.toggle("active");
+    });
+
+    // CLOSE MENU WHEN LINK CLICKED
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinksMenu.classList.remove('active');
+      });
+    });
+
+    // SMOOTH SCROLL FIX
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+      link.addEventListener("click", function (e) {
+        const target = document.querySelector(this.getAttribute("href"));
+        if (target) {
+          e.preventDefault();
+          const offset = 70;
+          const top = target.offsetTop - offset;
+          window.scrollTo({ top, behavior: "smooth" });
+        }
+      });
+    });
+
+  </script>
+  <style>
+    @keyframes rippleAnim {
+      0% {
+        width: 10px;
+        height: 10px;
+        opacity: 1;
       }
-    });
-  }, { threshold: 0.5 });
 
-  document.querySelectorAll('.rating-big').forEach(el => counterObserver.observe(el));
-
-  // ── Scroll progress bar ──
-  const progressBar = document.getElementById('scroll-progress-bar');
-  window.addEventListener('scroll', () => {
-    const scrollTop = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-    progressBar.style.width = pct + '%';
-  }, { passive: true });
-
-</script>
-<style>
-@keyframes rippleAnim {
-  0% { width: 10px; height: 10px; opacity: 1; }
-  100% { width: 200px; height: 200px; margin-left: -95px; margin-top: -95px; opacity: 0; }
-}
-</style>
+      100% {
+        width: 200px;
+        height: 200px;
+        margin-left: -95px;
+        margin-top: -95px;
+        opacity: 0;
+      }
+    }
+  </style>
 </body>
+
 </html>
